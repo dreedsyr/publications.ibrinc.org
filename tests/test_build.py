@@ -54,6 +54,11 @@ INST = [
     work(9, "Tornado shelters", topics=(("Decision-Making and Behavioral Economics", 0.001),)),
     work(10, "Not ours at all"),
     work(11, "Garbled naem", year=2001),
+    work(12, "TESTS OF BEHAVIORAL\u2010ECONOMIC ASSESSMENTS OF RELATIVE REINFORCER EFFICACY II: ECONOMIC COMPLEMENTS", year=2007,
+         authors=(("Steven R Hursh", None, True), ("Jaime K DEVINE", None, True), ("K.E. O\u2019Grady", None, False))),
+    work(13, "Patient retention in mobile and fixed-site methadone maintenance treatment", year=1996),
+    work(14, "Distributed communication in simulated space-dwelling groups", year=2005),
+    work(15, "Neurobehavioral effects of gamma-radiation exposure in rats", year=2008, abstract="relevant to astronauts on space missions"),
 ]
 ORCID = {"0000-0001-2345-6789": [
     work(20, "Paper listing only a university", year=2026, authors=(("Staff Person", "0000-0001-2345-6789", False),)),
@@ -119,6 +124,14 @@ def main():
     assert [i["year"] for i in items] == sorted((i["year"] for i in items), reverse=True)
     assert all("cited_by_count" not in i for i in items)
     assert B.norm_work_id("https://doi.org/10.3386/w12345") == "doi:10.3386/w12345"
+    caps = by_title["Tests of behavioral\u2010economic assessments of relative reinforcer efficacy II: Economic complements"]
+    assert [a["name"] for a in caps["authors"]] == ["Steven R. Hursh", "Jaime K. Devine", "K.E. O\u2019Grady"], caps["authors"]
+    assert by_title["Patient retention in mobile and fixed-site methadone maintenance treatment"]["tags"] == ["Substance Use Treatment"]
+    assert by_title["Distributed communication in simulated space-dwelling groups"]["tags"] == ["Space-Crew"]
+    assert by_title["Neurobehavioral effects of gamma-radiation exposure in rats"]["tags"] == [], "animal studies are not Space-Crew"
+    assert B.tag_work("x", [{"label": "N", "funders": ["Aeronautics"]}], "National Aeronautics and Space Administration") == ["N"]
+    assert B.fix_caps("BEHAVIORAL ECONOMICS AND EMPIRICAL PUBLIC POLICY") == "Behavioral economics and empirical public policy"
+    assert B.fix_caps("SLEEP") == "SLEEP" and B.fix_caps("Mixed Case TITLE") == "Mixed Case TITLE"
     print(f"OK: {len(items)} shown of {len(catalog)} catalog rows")
 
 

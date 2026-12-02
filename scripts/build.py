@@ -35,7 +35,7 @@ API = "https://api.openalex.org/works"
 SELECT = ",".join([
     "id", "doi", "display_name", "publication_year", "publication_date", "type",
     "authorships", "primary_location", "biblio", "abstract_inverted_index",
-    "topics", "keywords",
+    "topics", "keywords", "funders",
 ])
 SHEET_TABS = ("orcids", "hide", "overrides", "manual")
 
@@ -81,7 +81,34 @@ def clean_name(name: str) -> str:
         last, first = [p.strip() for p in name.split(",")]
         if first and last and len(first.split()) <= 4:
             name = f"{first} {last}"
+    # "Steven R Hursh" -> "Steven R. Hursh"; "Jaime K DEVINE" -> "Jaime K. Devine"
+    name = re.sub(r"(?<![\w.])([A-Z])(?![\w.'\u2019-])", r"\1.", name)
+    name = " ".join(w.capitalize() if len(w) > 3 and w.isalpha() and w.isupper() else w
+                    for w in name.split())
     return name
+
+
+_ROMAN = re.compile(r"^(?=[IVX])(X{0,3})(IX|IV|V?I{0,3})$")
+
+
+def fix_caps(title: str) -> str:
+    """Titles that arrive in ALL CAPS become sentence case: first word and the
+    word after a colon capitalized, Roman numerals kept."""
+    letters = [c for c in title if c.isalpha()]
+    if len(letters) < 8 or any(c.islower() for c in letters):
+        return title
+    words, out, cap_next = title.split(" "), [], True
+    for w in words:
+        core = w.strip(":;,.()")
+        if _ROMAN.match(core) and len(core) > 1:
+            new = w
+        elif cap_next:
+            new = w[:1].upper() + w[1:].lower()
+        else:
+            new = w.lower()
+        out.append(new)
+        cap_next = w.endswith((":", "?", "!"))
+    return " ".join(out)
 
 
 def to_int(value):
@@ -130,6 +157,12 @@ def fetch_json(url: str, params: dict) -> dict:
 
 
 def fetch_works(filter_expr: str) -> list[dict]:
+    if os.environ.get("OPENALEX_API_KEY", "").strip():
+        return _fetch_with_cursor(filter_expr)
+    return _fetch_by_years(filter_expr, 1900, dt.date.today().year + 1)
+
+
+def _fetch_with_cursor(filter_expr: str) -> list[dict]:
     works, cursor = [], "*"
     while cursor:
         page = fetch_json(API, {"filter": filter_expr, "per_page": 200,
@@ -139,6 +172,22 @@ def fetch_works(filter_expr: str) -> list[dict]:
         if not page.get("results"):
             break
     return works
+
+
+def _fetch_by_years(filter_expr: str, y0: int, y1: int) -> list[dict]:
+    """Without an API key OpenAlex serves only the first page (200 works) of
+    any query, so split the year range until every slice fits in one page."""
+    page = fetch_json(API, {"filter": f"{filter_expr},publication_year:{y0}-{y1}",
+                            "per_page": 200, "select": SELECT})
+    results = page.get("results", [])
+    count = (page.get("meta") or {}).get("count", 0)
+    if count <= len(results):
+        return results
+    if y0 >= y1:
+        log(f"WARNING: {count} works in {y0}, only {len(results)} fetched. Add an OPENALEX_API_KEY.")
+        return results
+    mid = (y0 + y1) // 2
+    return _fetch_by_years(filter_expr, y0, mid) + _fetch_by_years(filter_expr, mid + 1, y1)
 
 
 def load_sheet(source) -> dict[str, list[dict]]:
@@ -183,9 +232,17 @@ def download_sheet(sheet_id: str) -> bytes:
 
 # ------------------------------------------------------------ record shaping
 
-def tag_work(text: str, tag_defs: list[dict]) -> list[str]:
-    return [t["label"] for t in tag_defs
-            if any(re.search(p, text, re.I) for p in t["patterns"])]
+def tag_work(text: str, tag_defs: list[dict], funders: str = "") -> list[str]:
+    """A tag applies when one of its patterns matches the text (or one of its
+    optional "funders" names matches a funder) and none of its optional
+    "exclude" patterns does."""
+    out = []
+    for t in tag_defs:
+        hit = any(re.search(p, text, re.I) for p in t.get("patterns", []))
+        hit = hit or any(f.lower() in funders.lower() for f in t.get("funders", []))
+        if hit and not any(re.search(p, text, re.I) for p in t.get("exclude", [])):
+            out.append(t["label"])
+    return out
 
 
 def shape_work(w: dict, cfg: dict, ibr_orcids: dict, source: str) -> dict:
@@ -215,6 +272,9 @@ def shape_work(w: dict, cfg: dict, ibr_orcids: dict, source: str) -> dict:
     title = clean_text(w.get("display_name") or "")
     if title.endswith(".") and not title.endswith("..."):
         title = title[:-1]  # APA-style titles arrive with a trailing period
+    title = fix_caps(title)
+    funders = "; ".join(dict.fromkeys(
+        f.get("display_name", "") for f in (w.get("funders") or []) if isinstance(f, dict)))
     topics = " ; ".join(t.get("display_name", "") for t in (w.get("topics") or [])
                         if (t.get("score") or 0) >= cfg.get("min_topic_score", 0.3))
     keywords = " ; ".join(k.get("display_name", "") for k in (w.get("keywords") or [])
@@ -237,7 +297,8 @@ def shape_work(w: dict, cfg: dict, ibr_orcids: dict, source: str) -> dict:
         "pages": pages,
         "url": w.get("doi") or loc.get("landing_page_url") or w.get("id") or "",
         "type": w.get("type") or "",
-        "tags": tag_work(haystack, cfg["tags"]),
+        "tags": tag_work(haystack, cfg["tags"], funders),
+        "funders": funders,
         "source": source,
     }
 
@@ -365,7 +426,7 @@ def build(cfg: dict, raw_inst: list[dict], raw_by_orcid: dict[str, list[dict]],
             "pages": r.get("pages", ""), "url": link,
             "type": (r.get("type") or "article").strip().lower(),
             "tags": canon_tags(split_list(r.get("tags")), cfg),
-            "source": "manual", "status": "shown",
+            "funders": "", "source": "manual", "status": "shown",
         }
 
     ordered = sorted(records.values(),
@@ -381,7 +442,7 @@ def build(cfg: dict, raw_inst: list[dict], raw_by_orcid: dict[str, list[dict]],
         "type": r["type"], "title": r["title"],
         "authors": "; ".join(a["name"] + ("*" if a["ibr"] else "") for a in r["authors"]),
         "journal": r["venue"], "doi": r["doi"], "tags": ", ".join(r["tags"]),
-        "found_by": r["source"],
+        "funders": r["funders"], "found_by": r["source"],
         "openalex_url": "" if r["source"] == "manual" else f"https://openalex.org/{r['id']}",
     } for r in ordered]
     return items, catalog
@@ -414,7 +475,7 @@ def write_outputs(cfg: dict, items: list[dict], catalog: list[dict]) -> None:
                         encoding="utf-8")
 
     cols = ["status", "work_id", "year", "type", "title", "authors", "journal",
-            "doi", "tags", "found_by", "openalex_url"]
+            "doi", "tags", "funders", "found_by", "openalex_url"]
     with out_csv.open("w", newline="", encoding="utf-8-sig") as f:
         wr = csv.DictWriter(f, fieldnames=cols)
         wr.writeheader()
