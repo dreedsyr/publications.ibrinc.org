@@ -1,0 +1,53 @@
+name: Update publications
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "config.json"
+      - "scripts/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-publications
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Check build logic
+        run: python tests/test_build.py
+
+      - name: Fetch from OpenAlex and build the list
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          CONTROL_SHEET_ID: ${{ secrets.CONTROL_SHEET_ID }}
+        run: python scripts/build.py
+
+      - name: Commit the refreshed list
+        run: |
+          git config user.name "ibr-publications-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data/publications.json catalog/catalog.csv
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Refresh publications list"
+            git push
+          fi
