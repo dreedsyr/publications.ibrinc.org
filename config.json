@@ -1,0 +1,13 @@
+{
+  "institution_id": "I4210128658",
+  "institution_name": "Institutes for Behavior Resources",
+  "include_types": ["article", "review", "book-chapter"],
+  "min_topic_score": 0.3,
+  "tags": [
+    {"label": "Fatigue", "patterns": ["\\bfatigue[ds]?\\b"]},
+    {"label": "Sleep", "patterns": ["\\bsleep\\w*"]},
+    {"label": "Behavioral Economics", "patterns": ["\\bbehaviou?ral[- ]econom"]},
+    {"label": "Demand", "patterns": ["(?<!on[- ])\\bdemand\\b(?! characteristics)"]},
+    {"label": "Discounting", "patterns": ["\\bdiscounting\\b", "\\bdelay[- ]discount", "\\bdiscount(ed)? rates?\\b"]}
+  ]
+}
