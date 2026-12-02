@@ -1,6 +1,6272 @@
 {
- "generated": "",
- "count": 0,
- "tags": [],
- "items": []
+ "generated": "2026-12-02",
+ "count": 173,
+ "tags": [
+  "Fatigue",
+  "Sleep",
+  "Behavioral Economics",
+  "Demand",
+  "Discounting"
+ ],
+ "items": [
+  {
+   "id": "W7164202142",
+   "title": "Using Behavioral Economics to Examine Community Shelter Use Intention in a Kansas Sample",
+   "authors": [
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Elaina J. Sutley",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    }
+   ],
+   "venue": "Weather, Climate, and Society",
+   "year": 2026,
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "url": "https://doi.org/10.1175/wcas-d-26-0031.1",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W7197001544",
+   "title": "Further adaptation of cross-commodity purchase task methodology: The impact of preference rank on demand",
+   "authors": [
+    {
+     "name": "Sarah C. Weinsztok",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Michael Amlung",
+     "ibr": false
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2026,
+   "volume": "34",
+   "issue": "5",
+   "pages": "564–574",
+   "url": "https://doi.org/10.1037/pha0000872",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W7203570702",
+   "title": "Behavioral economics of artificial intelligence (AI) at work: Modeling demand for large language models in organizational contexts",
+   "authors": [
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Matthew M. Laske",
+     "ibr": true
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Florence D. DiGennaro Reed",
+     "ibr": false
+    },
+    {
+     "name": "Abigail Blackman",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of Organizational Behavior Management",
+   "year": 2026,
+   "volume": "46",
+   "issue": "4",
+   "pages": "366–389",
+   "url": "https://doi.org/10.1080/01608061.2026.2717085",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W7202075560",
+   "title": "The use of behavioral economic demand in human abuse potential assessment: A review and recommendations for future testing",
+   "authors": [
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Mikhail N. Koffarnus",
+     "ibr": false
+    },
+    {
+     "name": "Samuel F. Acuff",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Alexandra Johansen",
+     "ibr": false
+    },
+    {
+     "name": "Zachary Pierce-Messick",
+     "ibr": false
+    },
+    {
+     "name": "Matthew L. Banks",
+     "ibr": false
+    },
+    {
+     "name": "S. Stevens Negus",
+     "ibr": false
+    },
+    {
+     "name": "David N. Kearns",
+     "ibr": false
+    },
+    {
+     "name": "Dominic Chiapperino",
+     "ibr": false
+    },
+    {
+     "name": "Chad J. Reissig",
+     "ibr": false
+    },
+    {
+     "name": "Neil B. Varshneya",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2026,
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "url": "https://doi.org/10.1037/pha0000877",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W7138180236",
+   "title": "The quantitative economon model as a novel computational tool for addiction research",
+   "authors": [
+    {
+     "name": "Jeremy M. Haynes",
+     "ibr": false
+    },
+    {
+     "name": "Joel Correa da Rosa",
+     "ibr": false
+    },
+    {
+     "name": "Eduardo R. Butelman",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "S. Stevens Negus",
+     "ibr": false
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2026,
+   "volume": "34",
+   "issue": "4",
+   "pages": "352–362",
+   "url": "https://doi.org/10.1037/pha0000835",
+   "type": "article",
+   "tags": [
+    "Demand"
+   ]
+  },
+  {
+   "id": "W7160872836",
+   "title": "Twenty‐five years of simulated demand: A bibliometric and systematic review of hypothetical drug purchase tasks",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Samuel F. Acuff",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Alexandra Johansen",
+     "ibr": false
+    },
+    {
+     "name": "Zachary Pierce‐Messick",
+     "ibr": false
+    },
+    {
+     "name": "Matthew L. Banks",
+     "ibr": false
+    },
+    {
+     "name": "S. Stevens Negus",
+     "ibr": false
+    },
+    {
+     "name": "David N. Kearns",
+     "ibr": false
+    },
+    {
+     "name": "Dominic Chiapperino",
+     "ibr": false
+    },
+    {
+     "name": "Chad J. Reissig",
+     "ibr": false
+    },
+    {
+     "name": "Neil B. Varshneya",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2026,
+   "volume": "125",
+   "issue": "3",
+   "pages": "e70105",
+   "url": "https://doi.org/10.1002/jeab.70105",
+   "type": "review",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W7135195338",
+   "title": "Fatigued teams: night work impairs team performance and cohesion",
+   "authors": [
+    {
+     "name": "Ellyse Greer",
+     "ibr": false
+    },
+    {
+     "name": "Mikaela Owen",
+     "ibr": false
+    },
+    {
+     "name": "Peter G Roma",
+     "ibr": false
+    },
+    {
+     "name": "Crystal Yates",
+     "ibr": false
+    },
+    {
+     "name": "Linda Grosser",
+     "ibr": false
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Chantal Maïs",
+     "ibr": false
+    },
+    {
+     "name": "Cedric Buche",
+     "ibr": false
+    },
+    {
+     "name": "Siobhan Banks",
+     "ibr": false
+    }
+   ],
+   "venue": "SLEEP",
+   "year": 2026,
+   "volume": "49",
+   "issue": "7",
+   "pages": "zsag073",
+   "url": "https://doi.org/10.1093/sleep/zsag073",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W7129433855",
+   "title": "The Effect of Price on the Behavioural Economic Substitutability of Non‐Alcoholic and Alcoholic Beverages",
+   "authors": [
+    {
+     "name": "Samuel F. Acuff",
+     "ibr": false
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    }
+   ],
+   "venue": "Drug and Alcohol Review",
+   "year": 2026,
+   "volume": "45",
+   "issue": "2",
+   "pages": "e70121",
+   "url": "https://doi.org/10.1111/dar.70121",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W7125115137",
+   "title": "Benzodiazepine Tapering: A Marathon, Not a Sprint",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Emily Brunner",
+     "ibr": true
+    },
+    {
+     "name": "Chinyere Ogbonna",
+     "ibr": true
+    },
+    {
+     "name": "Maureen P. Boyle",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of Addiction Medicine",
+   "year": 2026,
+   "volume": "20",
+   "issue": "5",
+   "pages": "522–524",
+   "url": "https://doi.org/10.1097/adm.0000000000001657",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W7124678653",
+   "title": "Night shift worker sleep habits and demand for fatigue management features in a mobile application",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Amha Tekalign",
+     "ibr": false
+    },
+    {
+     "name": "Kyle Edward Chamberlin",
+     "ibr": false
+    },
+    {
+     "name": "Chantel Jewel Cooper",
+     "ibr": false
+    },
+    {
+     "name": "Joel Camacho",
+     "ibr": false
+    },
+    {
+     "name": "Daniel Bonsu",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "BMC Digital Health",
+   "year": 2026,
+   "volume": "4",
+   "issue": "1",
+   "pages": "5",
+   "url": "https://doi.org/10.1186/s44247-026-00240-5",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W7117566988",
+   "title": "Preclinical abuse potential testing using behavioral economics and drug self-administration demand-curve analysis: A strategy to improve resolution of drug stratification for regulatory control",
+   "authors": [
+    {
+     "name": "Matthew L. Banks",
+     "ibr": false
+    },
+    {
+     "name": "S. Stevens Negus",
+     "ibr": false
+    },
+    {
+     "name": "Neil B. Varshneya",
+     "ibr": false
+    },
+    {
+     "name": "Chad J. Reissig",
+     "ibr": false
+    },
+    {
+     "name": "Dominic Chiapperino",
+     "ibr": false
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "David N. Kearns",
+     "ibr": false
+    }
+   ],
+   "venue": "Pharmacological Reviews",
+   "year": 2025,
+   "volume": "78",
+   "issue": "2",
+   "pages": "100112",
+   "url": "https://doi.org/10.1016/j.pharmr.2025.100112",
+   "type": "review",
+   "tags": [
+    "Behavioral Economics"
+   ]
+  },
+  {
+   "id": "W7117291494",
+   "title": "Evaluating contributions of progressive ratio analysis to economic metrics of demand",
+   "authors": [
+    {
+     "name": "Joseph M. Lambert",
+     "ibr": false
+    },
+    {
+     "name": "Maria A. Osina",
+     "ibr": false
+    },
+    {
+     "name": "Johanna L. Staubitz",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Gregory J. Madden",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2025,
+   "volume": "125",
+   "issue": "1",
+   "pages": "e70077",
+   "url": "https://doi.org/10.1002/jeab.70077",
+   "type": "article",
+   "tags": [
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4411636291",
+   "title": "Workload predictions from a biomathematical model compared to top-of-descent NASA Task Load Index scores in commercial pilots",
+   "authors": [
+    {
+     "name": "Jaime K DEVINE",
+     "ibr": true
+    },
+    {
+     "name": "Kae YOSHIDA",
+     "ibr": false
+    },
+    {
+     "name": "Takeshi TANAKA",
+     "ibr": false
+    },
+    {
+     "name": "Kohei IKUTA",
+     "ibr": false
+    },
+    {
+     "name": "Wataru TANAKA",
+     "ibr": false
+    },
+    {
+     "name": "Jake CHOYNOWSKI",
+     "ibr": true
+    },
+    {
+     "name": "Steven R HURSH",
+     "ibr": true
+    }
+   ],
+   "venue": "Industrial Health",
+   "year": 2025,
+   "volume": "63",
+   "issue": "6",
+   "pages": "597–607",
+   "url": "https://doi.org/10.2486/indhealth.2025-0057",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4415547765",
+   "title": "Association of behavioral economic demand for kratom with DSM-5 use disorder: quantity and likelihood-based demand approaches",
+   "authors": [
+    {
+     "name": "Zachary Pierce-Messick",
+     "ibr": false
+    },
+    {
+     "name": "Kirsten E. Smith",
+     "ibr": false
+    },
+    {
+     "name": "Samuel F. Acuff",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "David H. Epstein",
+     "ibr": true
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    }
+   ],
+   "venue": "Addictive Behaviors Reports",
+   "year": 2025,
+   "volume": "22",
+   "issue": "",
+   "pages": "100638",
+   "url": "https://doi.org/10.1016/j.abrep.2025.100638",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4415004780",
+   "title": "Time estimation variability in delay discounting: Model comparison and considerations",
+   "authors": [
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Matthew W. Johnson",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    }
+   ],
+   "venue": "Behavioural Processes",
+   "year": 2025,
+   "volume": "233",
+   "issue": "",
+   "pages": "105281",
+   "url": "https://doi.org/10.1016/j.beproc.2025.105281",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Discounting"
+   ]
+  },
+  {
+   "id": "W4416738812",
+   "title": "A narrative review on in-flight use of consumer sleep technologies for aviation research",
+   "authors": [
+    {
+     "name": "Jaime K Devine",
+     "ibr": true
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "SLEEP Advances",
+   "year": 2025,
+   "volume": "6",
+   "issue": "4",
+   "pages": "zpaf076",
+   "url": "https://doi.org/10.1093/sleepadvances/zpaf076",
+   "type": "review",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4412006247",
+   "title": "Operant demand for cigarettes varies by unit of purchase: Comparing purchasing of packs and individual cigarettes",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2025,
+   "volume": "33",
+   "issue": "5",
+   "pages": "469–476",
+   "url": "https://doi.org/10.1037/pha0000787",
+   "type": "article",
+   "tags": [
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4414424704",
+   "title": "Sleep deprivation impairs team performance and cohesion",
+   "authors": [
+    {
+     "name": "Ellyse Greer",
+     "ibr": false
+    },
+    {
+     "name": "Mikaela Owen",
+     "ibr": false
+    },
+    {
+     "name": "Peter G Roma",
+     "ibr": false
+    },
+    {
+     "name": "Raymond W Matthews",
+     "ibr": false
+    },
+    {
+     "name": "Linda Grosser",
+     "ibr": false
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Siobhan Banks",
+     "ibr": false
+    }
+   ],
+   "venue": "SLEEPJ",
+   "year": 2025,
+   "volume": "49",
+   "issue": "1",
+   "pages": "zsaf288",
+   "url": "https://doi.org/10.1093/sleep/zsaf288",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4414309043",
+   "title": "Behavioral Economic Analysis of Framing Effects on Residential Safe Room Demand",
+   "authors": [
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Elaina J. Sutley",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    }
+   ],
+   "venue": "Natural Hazards Review",
+   "year": 2025,
+   "volume": "27",
+   "issue": "1",
+   "pages": "",
+   "url": "https://doi.org/10.1061/nhrefo.nheng-2461",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4412647540",
+   "title": "Differences in reinforcers earned and unit price predictions: A comparative study of concurrent progressive schedules",
+   "authors": [
+    {
+     "name": "Robert S. LeComte",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2025,
+   "volume": "124",
+   "issue": "1",
+   "pages": "e70043",
+   "url": "https://doi.org/10.1002/jeab.70043",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics"
+   ]
+  },
+  {
+   "id": "W4411847004",
+   "title": "Hypothetical Purchase Task Metrics Predict Responding on an Incentivized Purchase Task for Full and Reduced Nicotine Cigarettes",
+   "authors": [
+    {
+     "name": "Brett W Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Derek D Reed",
+     "ibr": true
+    },
+    {
+     "name": "Gideon P Naudé",
+     "ibr": false
+    },
+    {
+     "name": "Jessica C Harbaugh",
+     "ibr": false
+    },
+    {
+     "name": "Rebekah D Schlitzer",
+     "ibr": false
+    },
+    {
+     "name": "Melissa Mercincavage",
+     "ibr": false
+    },
+    {
+     "name": "Andrew A Strasser",
+     "ibr": false
+    },
+    {
+     "name": "Matthew W Johnson",
+     "ibr": false
+    },
+    {
+     "name": "Justin C Strickland",
+     "ibr": false
+    }
+   ],
+   "venue": "Nicotine and Tobacco Research",
+   "year": 2025,
+   "volume": "27",
+   "issue": "12",
+   "pages": "2281–2288",
+   "url": "https://doi.org/10.1093/ntr/ntaf132",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4409119026",
+   "title": "Projected alcohol demand in college students with heavy drinking",
+   "authors": [
+    {
+     "name": "Rebecca Kurnellas",
+     "ibr": false
+    },
+    {
+     "name": "Cassie Sutton",
+     "ibr": false
+    },
+    {
+     "name": "Brett Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Hailey Taylor",
+     "ibr": false
+    },
+    {
+     "name": "Aaron Smith",
+     "ibr": false
+    },
+    {
+     "name": "Derek Reed",
+     "ibr": true
+    },
+    {
+     "name": "Richard Yi",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2025,
+   "volume": "123",
+   "issue": "3",
+   "pages": "389–399",
+   "url": "https://doi.org/10.1002/jeab.70006",
+   "type": "article",
+   "tags": [
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4407904491",
+   "title": "Adaptive purchase tasks in the operant demand framework",
+   "authors": [
+    {
+     "name": "Shawn P. Gilroy",
+     "ibr": false
+    },
+    {
+     "name": "Mark J. Rzeszutek",
+     "ibr": false
+    },
+    {
+     "name": "Mikhail N. Koffarnus",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2025,
+   "volume": "33",
+   "issue": "2",
+   "pages": "199–208",
+   "url": "https://doi.org/10.1037/pha0000757",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4408644986",
+   "title": "shinybeez: A Shiny app for behavioral economic easy demand and discounting",
+   "authors": [
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2025,
+   "volume": "123",
+   "issue": "2",
+   "pages": "355–376",
+   "url": "https://doi.org/10.1002/jeab.70000",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand",
+    "Discounting"
+   ]
+  },
+  {
+   "id": "W4404141311",
+   "title": "Delay discounting validity and e-cigarette use: A comparison in e-cigarette users, combustible cigarette users, dual users, and nonusers",
+   "authors": [
+    {
+     "name": "Ji Young Kim",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Andrea Hobkirk",
+     "ibr": false
+    },
+    {
+     "name": "Jonathan Foulds",
+     "ibr": false
+    },
+    {
+     "name": "Nicole F. Seacord",
+     "ibr": false
+    },
+    {
+     "name": "Harley M. Ditzler",
+     "ibr": false
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2025,
+   "volume": "33",
+   "issue": "1",
+   "pages": "68–76",
+   "url": "https://doi.org/10.1037/pha0000748",
+   "type": "article",
+   "tags": [
+    "Discounting"
+   ]
+  },
+  {
+   "id": "W4406873740",
+   "title": "Anxiety and Depression Affect Sleep Quality: A Preliminary Investigation in Crowdsourced Samples of Autistic and Non-Autistic Adults",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Brian D. Greer",
+     "ibr": false
+    },
+    {
+     "name": "Megan L. Wenzell",
+     "ibr": false
+    },
+    {
+     "name": "Sarah Balser",
+     "ibr": false
+    },
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of Autism and Developmental Disorders",
+   "year": 2025,
+   "volume": "55",
+   "issue": "12",
+   "pages": "4358–4364",
+   "url": "https://doi.org/10.1007/s10803-025-06735-w",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4406149855",
+   "title": "Evaluation of a Biomathematical Modeling Software Tool for the Prediction of Risk in Flight Schedules Compared Against Incidence of Fatigue Reports",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Safety",
+   "year": 2025,
+   "volume": "11",
+   "issue": "1",
+   "pages": "4",
+   "url": "https://doi.org/10.3390/safety11010004",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4412840318",
+   "title": "Introduction to operant demand",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Samuel F. Acuff",
+     "ibr": false
+    }
+   ],
+   "venue": "Handbook of Operant Behavioral Economics",
+   "year": 2025,
+   "volume": "",
+   "issue": "",
+   "pages": "33–49",
+   "url": "https://doi.org/10.1016/b978-0-323-95745-8.00002-x",
+   "type": "book-chapter",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4406022596",
+   "title": "Make time for what matters: Five life lessons from James A. Sherman",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Florence D. DiGennaro Reed",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Applied Behavior Analysis",
+   "year": 2025,
+   "volume": "58",
+   "issue": "1",
+   "pages": "4–6",
+   "url": "https://doi.org/10.1002/jaba.2937",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W4406233690",
+   "title": "Optimizing variables for contingency management among infant caregivers using a simulated purchase task",
+   "authors": [
+    {
+     "name": "Jessica Day‐Watkins",
+     "ibr": false
+    },
+    {
+     "name": "Jason C. Vladescu",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Brent Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Madison Graham",
+     "ibr": false
+    },
+    {
+     "name": "Lauren K. Schnell‐Peskin",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2025,
+   "volume": "123",
+   "issue": "1",
+   "pages": "72–84",
+   "url": "https://doi.org/10.1002/jeab.4233",
+   "type": "article",
+   "tags": [
+    "Sleep",
+    "Behavioral Economics"
+   ]
+  },
+  {
+   "id": "W4412840328",
+   "title": "The birth and evolution of operant behavioral economics",
+   "authors": [
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    }
+   ],
+   "venue": "Handbook of Operant Behavioral Economics",
+   "year": 2025,
+   "volume": "",
+   "issue": "",
+   "pages": "1–31",
+   "url": "https://doi.org/10.1016/b978-0-323-95745-8.00013-4",
+   "type": "book-chapter",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4405796463",
+   "title": "Operant demand and public health",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Meredith S. Berry",
+     "ibr": false
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2024,
+   "volume": "123",
+   "issue": "1",
+   "pages": "3–9",
+   "url": "https://doi.org/10.1002/jeab.4236",
+   "type": "article",
+   "tags": [
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4404850119",
+   "title": "Feasibility and acceptability of wearing a neuromodulation device at night in individuals in recovery from opioid use disorder",
+   "authors": [
+    {
+     "name": "Kristy L. Meads",
+     "ibr": false
+    },
+    {
+     "name": "Steve Huettner",
+     "ibr": false
+    },
+    {
+     "name": "Dexter Amata",
+     "ibr": false
+    },
+    {
+     "name": "Hailey Johnson",
+     "ibr": false
+    },
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Shenali Warnakulasuriya",
+     "ibr": false
+    },
+    {
+     "name": "Keith R. Murphy",
+     "ibr": false
+    },
+    {
+     "name": "Cameron H. Good",
+     "ibr": false
+    }
+   ],
+   "venue": "Frontiers in Psychiatry",
+   "year": 2024,
+   "volume": "15",
+   "issue": "",
+   "pages": "1481795",
+   "url": "https://doi.org/10.3389/fpsyt.2024.1481795",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4403244904",
+   "title": "An Analysis of Variables Contributing to Board Certified Behavior Analyst® Turnover",
+   "authors": [
+    {
+     "name": "Abigail L. Blackman",
+     "ibr": false
+    },
+    {
+     "name": "Sandra A. Ruby",
+     "ibr": false
+    },
+    {
+     "name": "Byron Wine",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Yangue Li",
+     "ibr": false
+    }
+   ],
+   "venue": "Behavior Analysis in Practice",
+   "year": 2024,
+   "volume": "18",
+   "issue": "4",
+   "pages": "1124–1138",
+   "url": "https://doi.org/10.1007/s40617-024-00998-y",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W4401715542",
+   "title": "Sleep Behavior in Royal Australian Navy Shift Workers by Shift and Exposure to the SleepTank App",
+   "authors": [
+    {
+     "name": "Jaime K Devine",
+     "ibr": true
+    },
+    {
+     "name": "Nadine Cooper",
+     "ibr": false
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Military Medicine",
+   "year": 2024,
+   "volume": "189",
+   "issue": "Supplement_3",
+   "pages": "743–750",
+   "url": "https://doi.org/10.1093/milmed/usae253",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4390060910",
+   "title": "Adaptation of commodity purchase tasks to identify substitutable substance-free alternative activities for alcohol use",
+   "authors": [
+    {
+     "name": "Sarah C. Weinsztok",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Brandon P. Miller",
+     "ibr": false
+    },
+    {
+     "name": "Michael Amlung",
+     "ibr": false
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2024,
+   "volume": "32",
+   "issue": "4",
+   "pages": "398–409",
+   "url": "https://doi.org/10.1037/pha0000697",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4403179311",
+   "title": "Assessing the Validity of a Dog Treat Delivery System: A Technical Note",
+   "authors": [
+    {
+     "name": "Allyson R. Salzer",
+     "ibr": true
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Applied Behavior Analysis in Animal Training",
+   "year": 2024,
+   "volume": "1",
+   "issue": "1",
+   "pages": "",
+   "url": "https://doi.org/10.62981/sofn6648",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W4394818245",
+   "title": "Examining the Predictive Utility of Behavioral Economic Demand Indices and Subjective Effects on the Actualized Reinforcing Value of Menthol Cigarettes and Potential Alternatives",
+   "authors": [
+    {
+     "name": "Tyler G Erath",
+     "ibr": false
+    },
+    {
+     "name": "Jonathan A Schulz",
+     "ibr": false
+    },
+    {
+     "name": "Alice Hinton",
+     "ibr": false
+    },
+    {
+     "name": "Toral Mehta",
+     "ibr": false
+    },
+    {
+     "name": "Derek D Reed",
+     "ibr": true
+    },
+    {
+     "name": "Jennifer W Tidey",
+     "ibr": false
+    },
+    {
+     "name": "Theodore L Wagener",
+     "ibr": false
+    },
+    {
+     "name": "Andrea C Villanti",
+     "ibr": false
+    }
+   ],
+   "venue": "Nicotine and Tobacco Research",
+   "year": 2024,
+   "volume": "26",
+   "issue": "10",
+   "pages": "1429–1433",
+   "url": "https://doi.org/10.1093/ntr/ntae086",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4391837609",
+   "title": "Use of preexposure prophylaxis and condom purchasing decisions",
+   "authors": [
+    {
+     "name": "Nioud Mulugeta Gebru",
+     "ibr": false
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Christopher W. Kahler",
+     "ibr": false
+    },
+    {
+     "name": "Robert F. Leeman",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2024,
+   "volume": "121",
+   "issue": "2",
+   "pages": "233–245",
+   "url": "https://doi.org/10.1002/jeab.905",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W4390276543",
+   "title": "Consumer preferences for sleep-tracking wearables: The role of scientific evaluation and endorsement",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Sleep Health",
+   "year": 2023,
+   "volume": "10",
+   "issue": "2",
+   "pages": "163–170",
+   "url": "https://doi.org/10.1016/j.sleh.2023.11.009",
+   "type": "article",
+   "tags": [
+    "Sleep",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4388460089",
+   "title": "Using behavioral economics to optimize safer undergraduate late‐night transportation",
+   "authors": [
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Hannah W. Glatter",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Applied Behavior Analysis",
+   "year": 2023,
+   "volume": "57",
+   "issue": "1",
+   "pages": "117–130",
+   "url": "https://doi.org/10.1002/jaba.1029",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics"
+   ]
+  },
+  {
+   "id": "W4386256592",
+   "title": "Potential Effects of Permanent Daylight Savings Time on Daylight Exposure and Risk during Commute Times across United States Cities in 2023–2024 Using a Biomathematical Model of Fatigue",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Safety",
+   "year": 2023,
+   "volume": "9",
+   "issue": "3",
+   "pages": "59",
+   "url": "https://doi.org/10.3390/safety9030059",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4366779618",
+   "title": "Transitioning off methadone: A qualitative study exploring why patients discontinue methadone treatment for opioid use disorder",
+   "authors": [
+    {
+     "name": "Ashish P. Thakrar",
+     "ibr": false
+    },
+    {
+     "name": "Jarratt D. Pytell",
+     "ibr": false
+    },
+    {
+     "name": "Kenneth B. Stoller",
+     "ibr": false
+    },
+    {
+     "name": "Vickie Walters",
+     "ibr": true
+    },
+    {
+     "name": "Roger D. Weiss",
+     "ibr": false
+    },
+    {
+     "name": "Geetanjali Chander",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Substance Use and Addiction Treatment",
+   "year": 2023,
+   "volume": "150",
+   "issue": "",
+   "pages": "209055",
+   "url": "https://doi.org/10.1016/j.josat.2023.209055",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W4294992726",
+   "title": "Latent factor structure of behavioral economic heroin and cocaine demand curves",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Forrest Toegel",
+     "ibr": false
+    },
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "August F. Holtyn",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2023,
+   "volume": "31",
+   "issue": "2",
+   "pages": "378–385",
+   "url": "https://doi.org/10.1037/pha0000594",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4323922185",
+   "title": "Biomathematical modeling for the prediction of sleep behavior and comparison against cognitive performance in firefighters",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Mellena G. Nichols",
+     "ibr": false
+    },
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Safety Science",
+   "year": 2023,
+   "volume": "163",
+   "issue": "",
+   "pages": "106128",
+   "url": "https://doi.org/10.1016/j.ssci.2023.106128",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4323353459",
+   "title": "Alterations of pain pathways by experimental sleep disturbances in humans: central pain-inhibitory, cyclooxygenase, and endocannabinoid pathways",
+   "authors": [
+    {
+     "name": "Monika Haack",
+     "ibr": false
+    },
+    {
+     "name": "Larissa C Engert",
+     "ibr": false
+    },
+    {
+     "name": "Luciana Besedovsky",
+     "ibr": false
+    },
+    {
+     "name": "Michael R Goldstein",
+     "ibr": false
+    },
+    {
+     "name": "Jaime K Devine",
+     "ibr": true
+    },
+    {
+     "name": "Rammy Dang",
+     "ibr": false
+    },
+    {
+     "name": "Keeyon Olia",
+     "ibr": false
+    },
+    {
+     "name": "Victoria Molina",
+     "ibr": false
+    },
+    {
+     "name": "Suzanne M Bertisch",
+     "ibr": false
+    },
+    {
+     "name": "Navil Sethna",
+     "ibr": false
+    },
+    {
+     "name": "Norah Simpson",
+     "ibr": false
+    }
+   ],
+   "venue": "SLEEP",
+   "year": 2023,
+   "volume": "46",
+   "issue": "6",
+   "pages": "zsad061",
+   "url": "https://doi.org/10.1093/sleep/zsad061",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4283739390",
+   "title": "A general model of demand and discounting",
+   "authors": [
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    }
+   ],
+   "venue": "Psychology of Addictive Behaviors",
+   "year": 2023,
+   "volume": "37",
+   "issue": "1",
+   "pages": "37–56",
+   "url": "https://doi.org/10.1037/adb0000848",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand",
+    "Discounting"
+   ]
+  },
+  {
+   "id": "W4311024201",
+   "title": "Psychomotor Vigilance Performance in Participants with Excessive Daytime Sleepiness in Obstructive Sleep Apnea or Narcolepsy Compared with SAFTE-FAST Model Predictions",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Lindsay Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Jerryll Asin",
+     "ibr": false
+    },
+    {
+     "name": "Nicolaas de Vries",
+     "ibr": false
+    },
+    {
+     "name": "Patty E. Vonk",
+     "ibr": false
+    },
+    {
+     "name": "Annemiek Vermeeren",
+     "ibr": false
+    },
+    {
+     "name": "Claire E. H. M. Donjacour",
+     "ibr": false
+    },
+    {
+     "name": "Frederick Vinckenbosch",
+     "ibr": false
+    },
+    {
+     "name": "Johannes G. Ramaekers",
+     "ibr": false
+    },
+    {
+     "name": "Hennie Janssen",
+     "ibr": false
+    },
+    {
+     "name": "Grace Wang",
+     "ibr": false
+    },
+    {
+     "name": "Dan Chen",
+     "ibr": false
+    },
+    {
+     "name": "Lawrence P. Carter",
+     "ibr": false
+    },
+    {
+     "name": "Sebastiaan Overeem",
+     "ibr": false
+    },
+    {
+     "name": "Gert Jan Lammers",
+     "ibr": false
+    }
+   ],
+   "venue": "Neurology and Therapy",
+   "year": 2022,
+   "volume": "12",
+   "issue": "1",
+   "pages": "249–265",
+   "url": "https://doi.org/10.1007/s40120-022-00425-w",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4293051554",
+   "title": "Behavioral economic methods predict future COVID-19 vaccination",
+   "authors": [
+    {
+     "name": "Justin C Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Derek D Reed",
+     "ibr": false
+    },
+    {
+     "name": "Lauren Dayton",
+     "ibr": false
+    },
+    {
+     "name": "Matthew W Johnson",
+     "ibr": false
+    },
+    {
+     "name": "Carl Latkin",
+     "ibr": false
+    },
+    {
+     "name": "Lindsay P Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Translational Behavioral Medicine",
+   "year": 2022,
+   "volume": "12",
+   "issue": "10",
+   "pages": "1004–1008",
+   "url": "https://doi.org/10.1093/tbm/ibac057",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand",
+    "Discounting"
+   ]
+  },
+  {
+   "id": "W4285045253",
+   "title": "Time Cost and Demand: Implications for Public Policy",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Perspectives on Behavior Science",
+   "year": 2022,
+   "volume": "46",
+   "issue": "1",
+   "pages": "51–66",
+   "url": "https://doi.org/10.1007/s40614-022-00349-8",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4281678425",
+   "title": "Expert Demand for Consumer Sleep Technology Features and Wearable Devices: A Case Study",
+   "authors": [
+    {
+     "name": "Jaime K Devine",
+     "ibr": true
+    },
+    {
+     "name": "Lindsay P Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "IoT",
+   "year": 2022,
+   "volume": "3",
+   "issue": "2",
+   "pages": "315–331",
+   "url": "https://doi.org/10.3390/iot3020018",
+   "type": "article",
+   "tags": [
+    "Sleep",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4223445259",
+   "title": "Applied behavioral economics and public health policies: Historical precedence and translational promise",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "David P. Jarmolowicz",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Michael Amlung",
+     "ibr": false
+    }
+   ],
+   "venue": "Behavioural Processes",
+   "year": 2022,
+   "volume": "198",
+   "issue": "",
+   "pages": "104640",
+   "url": "https://doi.org/10.1016/j.beproc.2022.104640",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand",
+    "Discounting"
+   ]
+  },
+  {
+   "id": "W4223450256",
+   "title": "Technical, Regulatory, Economic, and Trust Issues Preventing Successful Integration of Sensors into the Mainstream Consumer Wearables Market",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Sensors",
+   "year": 2022,
+   "volume": "22",
+   "issue": "7",
+   "pages": "2731",
+   "url": "https://doi.org/10.3390/s22072731",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4224288306",
+   "title": "Differential effects of an experimental model of prolonged sleep disturbance on inflammation in healthy females and males",
+   "authors": [
+    {
+     "name": "Luciana Besedovsky",
+     "ibr": false
+    },
+    {
+     "name": "Rammy Dang",
+     "ibr": false
+    },
+    {
+     "name": "Larissa C Engert",
+     "ibr": false
+    },
+    {
+     "name": "Michael R Goldstein",
+     "ibr": false
+    },
+    {
+     "name": "Jaime K Devine",
+     "ibr": true
+    },
+    {
+     "name": "Suzanne M Bertisch",
+     "ibr": false
+    },
+    {
+     "name": "Janet M Mullington",
+     "ibr": false
+    },
+    {
+     "name": "Norah Simpson",
+     "ibr": false
+    },
+    {
+     "name": "Monika Haack",
+     "ibr": false
+    }
+   ],
+   "venue": "PNAS Nexus",
+   "year": 2022,
+   "volume": "1",
+   "issue": "1",
+   "pages": "pgac004",
+   "url": "https://doi.org/10.1093/pnasnexus/pgac004",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4210322883",
+   "title": "A behavioral economic analysis of smartwatches using internet‐based hypothetical demand",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Managerial and Decision Economics",
+   "year": 2022,
+   "volume": "43",
+   "issue": "7",
+   "pages": "2729–2736",
+   "url": "https://doi.org/10.1002/mde.3558",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W4206377678",
+   "title": "Behavioral economic methods to inform infectious disease response: Prevention, testing, and vaccination in the COVID-19 pandemic",
+   "authors": [
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Rachel N.S. Foster",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Robert S. LeComte",
+     "ibr": false
+    },
+    {
+     "name": "Fernanda S. Oda",
+     "ibr": false
+    },
+    {
+     "name": "Allyson R. Salzer",
+     "ibr": false
+    },
+    {
+     "name": "Tadd D. Schneider",
+     "ibr": false
+    },
+    {
+     "name": "Lauren Dayton",
+     "ibr": false
+    },
+    {
+     "name": "Carl Latkin",
+     "ibr": false
+    },
+    {
+     "name": "Matthew W. Johnson",
+     "ibr": false
+    }
+   ],
+   "venue": "PLOS ONE",
+   "year": 2022,
+   "volume": "17",
+   "issue": "1",
+   "pages": "e0258828",
+   "url": "https://doi.org/10.1371/journal.pone.0258828",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand",
+    "Discounting"
+   ]
+  },
+  {
+   "id": "W3217377452",
+   "title": "What Is Addiction? History, Terminology, and Core Concepts",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    }
+   ],
+   "venue": "Medical Clinics of North America",
+   "year": 2021,
+   "volume": "106",
+   "issue": "1",
+   "pages": "1–12",
+   "url": "https://doi.org/10.1016/j.mcna.2021.08.001",
+   "type": "review",
+   "tags": []
+  },
+  {
+   "id": "W3200146425",
+   "title": "Pilot Sleep Behavior across Time during Ultra-Long-Range Flights",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Caio R. Garcia",
+     "ibr": false
+    },
+    {
+     "name": "Audrey S. Simoes",
+     "ibr": false
+    },
+    {
+     "name": "Marina R. Guelere",
+     "ibr": false
+    },
+    {
+     "name": "Bruno de Godoy",
+     "ibr": false
+    },
+    {
+     "name": "Diego S. Silva",
+     "ibr": false
+    },
+    {
+     "name": "Philipe Pacheco",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Clocks & Sleep",
+   "year": 2021,
+   "volume": "3",
+   "issue": "4",
+   "pages": "515–527",
+   "url": "https://doi.org/10.3390/clockssleep3040036",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3200517716",
+   "title": "Bringing Primary Care to Opioid Treatment Programs",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Angela Mason",
+     "ibr": true
+    }
+   ],
+   "venue": "Treating Opioid Use Disorder in General Medical Settings",
+   "year": 2021,
+   "volume": "",
+   "issue": "",
+   "pages": "173–188",
+   "url": "https://doi.org/10.1007/978-3-030-80818-1_12",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3160170525",
+   "title": "Biomathematical Modeling Predicts Fatigue Risk in General Surgery Residents",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Elizabeth Mosher",
+     "ibr": false
+    },
+    {
+     "name": "Sarah Schumacher",
+     "ibr": false
+    },
+    {
+     "name": "Lisa Boyle",
+     "ibr": false
+    },
+    {
+     "name": "Jonathan E. Davis",
+     "ibr": false
+    },
+    {
+     "name": "Mark Smith",
+     "ibr": false
+    },
+    {
+     "name": "Shimae C. Fitzgibbons",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Surgical Education",
+   "year": 2021,
+   "volume": "78",
+   "issue": "6",
+   "pages": "2094–2101",
+   "url": "https://doi.org/10.1016/j.jsurg.2021.04.007",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3150677906",
+   "title": "What do researchers want in a consumer sleep technology?",
+   "authors": [
+    {
+     "name": "Jaime K Devine",
+     "ibr": true
+    },
+    {
+     "name": "Lindsay P Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Sleep",
+   "year": 2021,
+   "volume": "44",
+   "issue": "5",
+   "pages": "zsab078",
+   "url": "https://doi.org/10.1093/sleep/zsab078",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep",
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W3131752233",
+   "title": "Overcoming Barriers to Treatment of Opioid Use Disorder",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Ruchi M. Fitzgerald",
+     "ibr": false
+    },
+    {
+     "name": "Sarah E. Wakeman",
+     "ibr": false
+    }
+   ],
+   "venue": "JAMA",
+   "year": 2021,
+   "volume": "325",
+   "issue": "12",
+   "pages": "1149",
+   "url": "https://doi.org/10.1001/jama.2021.1741",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W3131819667",
+   "title": "A zero‐bounded model of operant demand",
+   "authors": [
+    {
+     "name": "Shawn P. Gilroy",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2021,
+   "volume": "115",
+   "issue": "3",
+   "pages": "729–746",
+   "url": "https://doi.org/10.1002/jeab.679",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W3129890582",
+   "title": "Purchase task sensitivity to drug and nondrug reinforcers in opioid‐agonist treatment patients",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Alan Silberberg",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2021,
+   "volume": "115",
+   "issue": "3",
+   "pages": "717–728",
+   "url": "https://doi.org/10.1002/jeab.681",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W3128155634",
+   "title": "Behavioral economic demand in opioid treatment: Predictive validity of hypothetical purchase tasks for heroin, cocaine, and benzodiazepines",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Lillian Blank",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Drug and Alcohol Dependence",
+   "year": 2021,
+   "volume": "221",
+   "issue": "",
+   "pages": "108562",
+   "url": "https://doi.org/10.1016/j.drugalcdep.2021.108562",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W3193033652",
+   "title": "Addressing fatigue in medical residents with biomathematical fatigue modeling",
+   "authors": [
+    {
+     "name": "Lindsay P Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Jaime K Devine",
+     "ibr": true
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Jonathan E Davis",
+     "ibr": false
+    },
+    {
+     "name": "Mark Smith",
+     "ibr": false
+    },
+    {
+     "name": "Lisa Boyle",
+     "ibr": false
+    },
+    {
+     "name": "Shimae C Fitzgibbons",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Occupational Health",
+   "year": 2021,
+   "volume": "63",
+   "issue": "1",
+   "pages": "e12267",
+   "url": "https://doi.org/10.1002/1348-9585.12267",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3113553538",
+   "title": "Validation of Zulu Watch against Polysomnography and Actigraphy for On-Wrist Sleep-Wake Determination and Sleep-Depth Estimation",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Evan D. Chinoy",
+     "ibr": false
+    },
+    {
+     "name": "Rachel R. Markwald",
+     "ibr": false
+    },
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Sensors",
+   "year": 2020,
+   "volume": "21",
+   "issue": "1",
+   "pages": "76",
+   "url": "https://doi.org/10.3390/s21010076",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3107675738",
+   "title": "Quantifying the Impact of Public Perceptions on Vaccine Acceptance Using Behavioral Economics",
+   "authors": [
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    }
+   ],
+   "venue": "Frontiers in Public Health",
+   "year": 2020,
+   "volume": "8",
+   "issue": "",
+   "pages": "608852",
+   "url": "https://doi.org/10.3389/fpubh.2020.608852",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W3109482862",
+   "title": "Trends in Strategic Napping in Surgical Residents by Gender, Postgraduate Year, Work Schedule, and Clinical Rotation",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Elizabeth Mosher",
+     "ibr": false
+    },
+    {
+     "name": "Sarah Schumacher",
+     "ibr": false
+    },
+    {
+     "name": "Lisa Boyle",
+     "ibr": false
+    },
+    {
+     "name": "Jonathan E. Davis",
+     "ibr": false
+    },
+    {
+     "name": "Mark Smith",
+     "ibr": false
+    },
+    {
+     "name": "Shimae Fitzgibbons",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Surgical Education",
+   "year": 2020,
+   "volume": "78",
+   "issue": "4",
+   "pages": "1256–1268",
+   "url": "https://doi.org/10.1016/j.jsurg.2020.11.010",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3049386731",
+   "title": "The Importance of Validating Sleep Behavior Models for Fatigue Management Software in Military Aviation",
+   "authors": [
+    {
+     "name": "Michel A Paul",
+     "ibr": false
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Ryan J Love",
+     "ibr": false
+    }
+   ],
+   "venue": "Military Medicine",
+   "year": 2020,
+   "volume": "185",
+   "issue": "11-12",
+   "pages": "e1986–e1991",
+   "url": "https://doi.org/10.1093/milmed/usaa210",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3080457946",
+   "title": "Fatigue in surgical residents an analysis of duty-hours and the effect of hypothetical naps on predicted performance",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Lisa Boyle",
+     "ibr": false
+    },
+    {
+     "name": "Jonathan E. Davis",
+     "ibr": false
+    },
+    {
+     "name": "Mark Smith",
+     "ibr": false
+    },
+    {
+     "name": "Shimae C. Fitzgibbons",
+     "ibr": false
+    }
+   ],
+   "venue": "The American Journal of Surgery",
+   "year": 2020,
+   "volume": "221",
+   "issue": "5",
+   "pages": "866–871",
+   "url": "https://doi.org/10.1016/j.amjsurg.2020.08.015",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3080758932",
+   "title": "Predictive and proactive fatigue risk management approaches in commercial aviation",
+   "authors": [
+    {
+     "name": "Suresh Rangan",
+     "ibr": false
+    },
+    {
+     "name": "Samantha M. Riedy",
+     "ibr": false
+    },
+    {
+     "name": "Rob Bassett",
+     "ibr": false
+    },
+    {
+     "name": "Zachary A. Klinck",
+     "ibr": false
+    },
+    {
+     "name": "Patrick Hagerty",
+     "ibr": false
+    },
+    {
+     "name": "Ethan Schek",
+     "ibr": false
+    },
+    {
+     "name": "Ying Zhang",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Hans P.A. Van Dongen",
+     "ibr": false
+    }
+   ],
+   "venue": "Chronobiology International",
+   "year": 2020,
+   "volume": "37",
+   "issue": "9-10",
+   "pages": "1479–1482",
+   "url": "https://doi.org/10.1080/07420528.2020.1803902",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3037118768",
+   "title": "Practice parameters for the use of actigraphy in the military operational context: the Walter Reed Army Institute of Research Operational Research Kit-Actigraphy (WORK-A)",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": false
+    },
+    {
+     "name": "Tina Burke",
+     "ibr": false
+    },
+    {
+     "name": "Kajsa Carlsson",
+     "ibr": false
+    },
+    {
+     "name": "Vincent F. Capaldi",
+     "ibr": false
+    },
+    {
+     "name": "Ashlee B. McKeon",
+     "ibr": false
+    },
+    {
+     "name": "Walter J. Sowden",
+     "ibr": false
+    }
+   ],
+   "venue": "Military Medical Research",
+   "year": 2020,
+   "volume": "7",
+   "issue": "1",
+   "pages": "31",
+   "url": "https://doi.org/10.1186/s40779-020-00255-7",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3014634643",
+   "title": "Additional Barriers to Methadone Use in Hospitals and Skilled Nursing Facilities—Reply",
+   "authors": [
+    {
+     "name": "Jarratt D. Pytell",
+     "ibr": false
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    }
+   ],
+   "venue": "JAMA Internal Medicine",
+   "year": 2020,
+   "volume": "180",
+   "issue": "4",
+   "pages": "615",
+   "url": "https://doi.org/10.1001/jamainternmed.2020.0117",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W3001145598",
+   "title": "How Not to Spend an Opioid Settlement",
+   "authors": [
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    }
+   ],
+   "venue": "JAMA",
+   "year": 2020,
+   "volume": "323",
+   "issue": "11",
+   "pages": "1031",
+   "url": "https://doi.org/10.1001/jama.2020.1371",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W3010733454",
+   "title": "Sleep disturbances and predictors of nondeployability among active-duty Army soldiers: an odds ratio analysis of medical healthcare data from fiscal year 2018",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Jacob Collen",
+     "ibr": false
+    },
+    {
+     "name": "Jake J. Choynowski",
+     "ibr": false
+    },
+    {
+     "name": "Vincent Capaldi",
+     "ibr": false
+    }
+   ],
+   "venue": "Military Medical Research",
+   "year": 2020,
+   "volume": "7",
+   "issue": "1",
+   "pages": "10",
+   "url": "https://doi.org/10.1186/s40779-020-00239-7",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3088761506",
+   "title": "The Role of Evidence in the US Response to the Opioid Crisis",
+   "authors": [
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": true
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": false
+    }
+   ],
+   "venue": "Epidemiologic Reviews",
+   "year": 2020,
+   "volume": "42",
+   "issue": "1",
+   "pages": "167–170",
+   "url": "https://doi.org/10.1093/epirev/mxaa004",
+   "type": "review",
+   "tags": []
+  },
+  {
+   "id": "W2995731341",
+   "title": "Help Is on the Way: Medicare Coverage of Opioid Treatment Programs",
+   "authors": [
+    {
+     "name": "Cynthia Felix",
+     "ibr": false
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the American Geriatrics Society",
+   "year": 2019,
+   "volume": "68",
+   "issue": "3",
+   "pages": "637–640",
+   "url": "https://doi.org/10.1111/jgs.16281",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2927774293",
+   "title": "An exact solution for unit elasticity in the exponential model of operant demand",
+   "authors": [
+    {
+     "name": "Shawn P. Gilroy",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Donald A. Hantula",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2019,
+   "volume": "27",
+   "issue": "6",
+   "pages": "588–597",
+   "url": "https://doi.org/10.1037/pha0000268",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2987308594",
+   "title": "Facilitating Methadone Use in Hospitals and Skilled Nursing Facilities",
+   "authors": [
+    {
+     "name": "Jarratt D. Pytell",
+     "ibr": false
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    }
+   ],
+   "venue": "JAMA Internal Medicine",
+   "year": 2019,
+   "volume": "180",
+   "issue": "1",
+   "pages": "7",
+   "url": "https://doi.org/10.1001/jamainternmed.2019.5731",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2980559034",
+   "title": "Exercise before bed does not impact sleep inertia in young healthy males",
+   "authors": [
+    {
+     "name": "Grace E. Vincent",
+     "ibr": false
+    },
+    {
+     "name": "Charli Sargent",
+     "ibr": false
+    },
+    {
+     "name": "Gregory D. Roach",
+     "ibr": false
+    },
+    {
+     "name": "Dean J. Miller",
+     "ibr": false
+    },
+    {
+     "name": "Katya Kovac",
+     "ibr": false
+    },
+    {
+     "name": "Aaron T. Scanlan",
+     "ibr": false
+    },
+    {
+     "name": "Lauren B. Waggoner",
+     "ibr": true
+    },
+    {
+     "name": "Michele Lastella",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Sleep Research",
+   "year": 2019,
+   "volume": "29",
+   "issue": "3",
+   "pages": "e12903",
+   "url": "https://doi.org/10.1111/jsr.12903",
+   "type": "article",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3105186048",
+   "title": "A Historical Perspective on the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "137–157",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0014",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3100903446",
+   "title": "Criminal Justice Policy and the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "204–219",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0018",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3104408614",
+   "title": "Harm Reduction Policy for the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "191–203",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0017",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3099727503",
+   "title": "Misuse of Opioids",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "43–50",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0005",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W4241704824",
+   "title": "Opioid Addiction",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "51–60",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0006",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W4234360302",
+   "title": "Opioid Overdose",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "61–65",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0007",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3099063080",
+   "title": "Opioids and Families",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "113–123",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0011",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3105321059",
+   "title": "Opioids and Pregnancy",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "99–105",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0009",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3098323467",
+   "title": "Opioids and Teenagers",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "107–112",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0010",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3100069045",
+   "title": "Prevention Policy for the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "159–170",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0015",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3104972965",
+   "title": "Recovery from Opioid Addiction",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "125–133",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0012",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3098045822",
+   "title": "Surveillance, Evaluation, and Research and the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "220–229",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0019",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3098114525",
+   "title": "The Basics of Opioids and Opioid Addiction",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "3–25",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0002",
+   "type": "book-chapter",
+   "tags": [
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W3101709915",
+   "title": "Treatment and Recovery Policy for the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "171–190",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0016",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3099011130",
+   "title": "Treatment for Opioid Addiction",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "67–97",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0008",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3103186352",
+   "title": "Use of Opioid Medications for Pain",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "29–41",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0004",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W3099148158",
+   "title": "What to Do for the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "230–247",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.003.0020",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W2966338652",
+   "title": "Lessons Learned From the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    }
+   ],
+   "venue": "JAMA",
+   "year": 2019,
+   "volume": "322",
+   "issue": "9",
+   "pages": "809",
+   "url": "https://doi.org/10.1001/jama.2019.9794",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2965330371",
+   "title": "Precision Medicine for Sleep Loss and Fatigue Management",
+   "authors": [
+    {
+     "name": "Luis E. Pichard",
+     "ibr": false
+    },
+    {
+     "name": "Guido Simonelli",
+     "ibr": false
+    },
+    {
+     "name": "Lindsay Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Thomas J. Balkin",
+     "ibr": false
+    },
+    {
+     "name": "Steven Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Sleep Medicine Clinics",
+   "year": 2019,
+   "volume": "14",
+   "issue": "3",
+   "pages": "399–406",
+   "url": "https://doi.org/10.1016/j.jsmc.2019.05.006",
+   "type": "review",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2940377069",
+   "title": "Making Amends for the Opioid Epidemic",
+   "authors": [
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    }
+   ],
+   "venue": "JAMA",
+   "year": 2019,
+   "volume": "321",
+   "issue": "15",
+   "pages": "1446",
+   "url": "https://doi.org/10.1001/jama.2019.3505",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2917008334",
+   "title": "Behavioral economic demand metrics for abuse deterrent and abuse potential quantification",
+   "authors": [
+    {
+     "name": "Lindsay P. Schwartz",
+     "ibr": true
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": false
+    },
+    {
+     "name": "Jack E. Henningfield",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Edward J. Cone",
+     "ibr": false
+    },
+    {
+     "name": "August R. Buchhalter",
+     "ibr": false
+    },
+    {
+     "name": "Reginald V. Fant",
+     "ibr": false
+    },
+    {
+     "name": "Sidney H. Schnoll",
+     "ibr": false
+    }
+   ],
+   "venue": "Drug and Alcohol Dependence",
+   "year": 2019,
+   "volume": "198",
+   "issue": "",
+   "pages": "13–20",
+   "url": "https://doi.org/10.1016/j.drugalcdep.2019.01.022",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2913714218",
+   "title": "Barriers and facilitators of hepatitis C treatment uptake among people who inject drugs enrolled in opioid treatment programs in Baltimore",
+   "authors": [
+    {
+     "name": "Oluwaseun Falade-Nwulia",
+     "ibr": false
+    },
+    {
+     "name": "Risha Irvin",
+     "ibr": false
+    },
+    {
+     "name": "Alana Merkow",
+     "ibr": false
+    },
+    {
+     "name": "Mark Sulkowski",
+     "ibr": false
+    },
+    {
+     "name": "Alexander Niculescu",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Kenneth Stoller",
+     "ibr": false
+    },
+    {
+     "name": "David L. Thomas",
+     "ibr": false
+    },
+    {
+     "name": "Carl Latkin",
+     "ibr": false
+    },
+    {
+     "name": "Shruti H. Mehta",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Substance Abuse Treatment",
+   "year": 2019,
+   "volume": "100",
+   "issue": "",
+   "pages": "45–51",
+   "url": "https://doi.org/10.1016/j.jsat.2019.01.021",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2904924274",
+   "title": "The R package beezdemand: Behavioral Economic Easy Demand",
+   "authors": [
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Shawn P. Gilroy",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Mikhail N. Koffarnus",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Perspectives on Behavior Science",
+   "year": 2018,
+   "volume": "42",
+   "issue": "1",
+   "pages": "163–180",
+   "url": "https://doi.org/10.1007/s40614-018-00187-7",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2802479318",
+   "title": "How much is left in your “sleep tank”? Proof of concept for a simple model for sleep history feedback",
+   "authors": [
+    {
+     "name": "Jillian Dorrian",
+     "ibr": false
+    },
+    {
+     "name": "Steven Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Lauren Waggoner",
+     "ibr": true
+    },
+    {
+     "name": "Crystal Grant",
+     "ibr": false
+    },
+    {
+     "name": "Maja Pajcin",
+     "ibr": false
+    },
+    {
+     "name": "Charlotte Gupta",
+     "ibr": false
+    },
+    {
+     "name": "Alison Coates",
+     "ibr": false
+    },
+    {
+     "name": "David Kennaway",
+     "ibr": false
+    },
+    {
+     "name": "Gary Wittert",
+     "ibr": false
+    },
+    {
+     "name": "Leonie Heilbronn",
+     "ibr": false
+    },
+    {
+     "name": "Chris Della Vedova",
+     "ibr": false
+    },
+    {
+     "name": "Siobhan Banks",
+     "ibr": false
+    }
+   ],
+   "venue": "Accident Analysis & Prevention",
+   "year": 2018,
+   "volume": "126",
+   "issue": "",
+   "pages": "177–183",
+   "url": "https://doi.org/10.1016/j.aap.2018.01.007",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2792863262",
+   "title": "Substitutability of nicotine alone and an electronic cigarette liquid using a concurrent choice assay in rats: A behavioral economic analysis",
+   "authors": [
+    {
+     "name": "John R. Smethells",
+     "ibr": false
+    },
+    {
+     "name": "Andrew C. Harris",
+     "ibr": false
+    },
+    {
+     "name": "Danielle Burroughs",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Mark G. LeSage",
+     "ibr": false
+    }
+   ],
+   "venue": "Drug and Alcohol Dependence",
+   "year": 2018,
+   "volume": "185",
+   "issue": "",
+   "pages": "58–66",
+   "url": "https://doi.org/10.1016/j.drugalcdep.2017.12.008",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2783953654",
+   "title": "Whole-Body Oxygen (16O) Ion-Exposure-Induced Impairments in Social Odor Recognition Memory in Rats are Dose and Time Dependent",
+   "authors": [
+    {
+     "name": "Ami Mange",
+     "ibr": false
+    },
+    {
+     "name": "Yuqing Cao",
+     "ibr": false
+    },
+    {
+     "name": "SiYuan Zhang",
+     "ibr": false
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": true
+    },
+    {
+     "name": "Catherine M. Davis",
+     "ibr": false
+    }
+   ],
+   "venue": "Radiation Research",
+   "year": 2018,
+   "volume": "189",
+   "issue": "3",
+   "pages": "292–299",
+   "url": "https://doi.org/10.1667/rr14849.1",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2782571815",
+   "title": "Does Implementation of Biomathematical Models Mitigate Fatigue and Fatigue-related Risks in Emergency Medical Services Operations? A Systematic Review",
+   "authors": [
+    {
+     "name": "Francine O. James",
+     "ibr": true
+    },
+    {
+     "name": "Lauren B. Waggoner",
+     "ibr": false
+    },
+    {
+     "name": "Patricia M. Weiss",
+     "ibr": false
+    },
+    {
+     "name": "P. Daniel Patterson",
+     "ibr": false
+    },
+    {
+     "name": "J. Stephen Higgins",
+     "ibr": false
+    },
+    {
+     "name": "Eddy S. Lang",
+     "ibr": false
+    },
+    {
+     "name": "Hans P. A. Van Dongen",
+     "ibr": false
+    }
+   ],
+   "venue": "Prehospital Emergency Care",
+   "year": 2018,
+   "volume": "22",
+   "issue": "sup1",
+   "pages": "69–80",
+   "url": "https://doi.org/10.1080/10903127.2017.1384875",
+   "type": "review",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2771160526",
+   "title": "Eliminating the Controlled Napping Policy at CSX Is a Blow to Public Safety",
+   "authors": [
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Sean PA Drummond",
+     "ibr": false
+    }
+   ],
+   "venue": "Sleep",
+   "year": 2017,
+   "volume": "40",
+   "issue": "10",
+   "pages": "",
+   "url": "https://doi.org/10.1093/sleep/zsx150",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2593323271",
+   "title": "Time constraints in the alcohol purchase task",
+   "authors": [
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "James G. Murphy",
+     "ibr": false
+    },
+    {
+     "name": "Amy J. Henley",
+     "ibr": false
+    },
+    {
+     "name": "Florence D. DiGennaro Reed",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2017,
+   "volume": "25",
+   "issue": "3",
+   "pages": "186–197",
+   "url": "https://doi.org/10.1037/pha0000110",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2616251022",
+   "title": "Reinforcing effectiveness of midazolam, ethanol, and sucrose: behavioral economic comparison of a mixture relative to its component solutions",
+   "authors": [
+    {
+     "name": "E. Andrew Townsend",
+     "ibr": false
+    },
+    {
+     "name": "Donna M. Platt",
+     "ibr": false
+    },
+    {
+     "name": "James K. Rowlett",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Kevin B. Freeman",
+     "ibr": false
+    }
+   ],
+   "venue": "Behavioural Pharmacology",
+   "year": 2017,
+   "volume": "28",
+   "issue": "5",
+   "pages": "386–393",
+   "url": "https://doi.org/10.1097/fbp.0000000000000308",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2604504203",
+   "title": "Progress of and Prospects for Hypothetical Purchase Task Questionnaires in Consumer Behavior Analysis and Public Policy",
+   "authors": [
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Florence D. DiGennaro Reed",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "The Behavior Analyst",
+   "year": 2017,
+   "volume": "40",
+   "issue": "2",
+   "pages": "329–342",
+   "url": "https://doi.org/10.1007/s40614-017-0100-2",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics"
+   ]
+  },
+  {
+   "id": "W2592519201",
+   "title": "Time of day effects on railroad roadway worker injury risk",
+   "authors": [
+    {
+     "name": "Clark Calabrese",
+     "ibr": false
+    },
+    {
+     "name": "Bianka Mejia",
+     "ibr": false
+    },
+    {
+     "name": "Catherine A. McInnis",
+     "ibr": false
+    },
+    {
+     "name": "Megan France",
+     "ibr": false
+    },
+    {
+     "name": "Eric Nadler",
+     "ibr": false
+    },
+    {
+     "name": "Thomas G. Raslear",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of Safety Research",
+   "year": 2017,
+   "volume": "61",
+   "issue": "",
+   "pages": "53–64",
+   "url": "https://doi.org/10.1016/j.jsr.2017.02.007",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2562484854",
+   "title": "The Rodent Psychomotor Vigilance Test (rPVT): A Method for Assessing Neurobehavioral Performance in Rats and Mice",
+   "authors": [
+    {
+     "name": "Catherine M. Davis",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Visualized Experiments",
+   "year": 2016,
+   "volume": "",
+   "issue": "118",
+   "pages": "",
+   "url": "https://doi.org/10.3791/54629-v",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2525482247",
+   "title": "Patient-centered methadone treatment: a randomized clinical trial",
+   "authors": [
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    },
+    {
+     "name": "Sharon M. Kelly",
+     "ibr": false
+    },
+    {
+     "name": "Shannon G. Mitchell",
+     "ibr": false
+    },
+    {
+     "name": "Jan Gryczynski",
+     "ibr": false
+    },
+    {
+     "name": "Kevin E. O'Grady",
+     "ibr": false
+    },
+    {
+     "name": "Devang Gandhi",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": false
+    }
+   ],
+   "venue": "Addiction",
+   "year": 2016,
+   "volume": "112",
+   "issue": "3",
+   "pages": "454–464",
+   "url": "https://doi.org/10.1111/add.13622",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2489701406",
+   "title": "Toward quantifying the abuse liability of ultraviolet tanning: A behavioral economic approach to tanning addiction",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Amel Becirevic",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2016,
+   "volume": "106",
+   "issue": "1",
+   "pages": "93–106",
+   "url": "https://doi.org/10.1002/jeab.216",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2395693294",
+   "title": "Incorporation of poison center services in a state‐wide overdose education and naloxone distribution program",
+   "authors": [
+    {
+     "name": "Suzanne Doyon",
+     "ibr": false
+    },
+    {
+     "name": "Carleigh Benton",
+     "ibr": false
+    },
+    {
+     "name": "Bruce A. Anderson",
+     "ibr": false
+    },
+    {
+     "name": "Michael Baier",
+     "ibr": false
+    },
+    {
+     "name": "Erin Haas",
+     "ibr": false
+    },
+    {
+     "name": "Lisa Hadley",
+     "ibr": false
+    },
+    {
+     "name": "Jennifer Maehr",
+     "ibr": false
+    },
+    {
+     "name": "Kathleen Rebbert‐Franklin",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Christopher Welsh",
+     "ibr": false
+    }
+   ],
+   "venue": "The American Journal on Addictions",
+   "year": 2016,
+   "volume": "25",
+   "issue": "4",
+   "pages": "301–306",
+   "url": "https://doi.org/10.1111/ajad.12384",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2172587217",
+   "title": "A rodent model of the human psychomotor vigilance test: Performance comparisons",
+   "authors": [
+    {
+     "name": "Catherine M. Davis",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of Neuroscience Methods",
+   "year": 2015,
+   "volume": "259",
+   "issue": "",
+   "pages": "57–71",
+   "url": "https://doi.org/10.1016/j.jneumeth.2015.11.014",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W1028908987",
+   "title": "Dopamine D2-Like Receptors and Behavioral Economics of Food Reinforcement",
+   "authors": [
+    {
+     "name": "Paul L Soto",
+     "ibr": false
+    },
+    {
+     "name": "Takato Hiranita",
+     "ibr": false
+    },
+    {
+     "name": "Ming Xu",
+     "ibr": false
+    },
+    {
+     "name": "Steven R Hursh",
+     "ibr": true
+    },
+    {
+     "name": "David K Grandy",
+     "ibr": false
+    },
+    {
+     "name": "Jonathan L Katz",
+     "ibr": false
+    }
+   ],
+   "venue": "Neuropsychopharmacology",
+   "year": 2015,
+   "volume": "41",
+   "issue": "4",
+   "pages": "971–978",
+   "url": "https://doi.org/10.1038/npp.2015.223",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics"
+   ]
+  },
+  {
+   "id": "W2137379078",
+   "title": "Behavioral Economics and the Analysis of Consumption and Choice",
+   "authors": [
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    }
+   ],
+   "venue": "Managerial and Decision Economics",
+   "year": 2015,
+   "volume": "37",
+   "issue": "4-5",
+   "pages": "224–238",
+   "url": "https://doi.org/10.1002/mde.2724",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W1574890109",
+   "title": "Hypothetical Purchase Task Questionnaires for Behavioral Economic Assessments of Value and Motivation",
+   "authors": [
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Stanton Hudja",
+     "ibr": true
+    }
+   ],
+   "venue": "Managerial and Decision Economics",
+   "year": 2015,
+   "volume": "37",
+   "issue": "4-5",
+   "pages": "306–323",
+   "url": "https://doi.org/10.1002/mde.2718",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2113752259",
+   "title": "Prior Experience with Non-Prescribed Buprenorphine: Role in Treatment Entry and Retention",
+   "authors": [
+    {
+     "name": "Laura B. Monico",
+     "ibr": false
+    },
+    {
+     "name": "Shannon Gwin Mitchell",
+     "ibr": false
+    },
+    {
+     "name": "Jan Gryczynski",
+     "ibr": false
+    },
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    },
+    {
+     "name": "Kevin E. O’Grady",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild K. Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Substance Abuse Treatment",
+   "year": 2015,
+   "volume": "57",
+   "issue": "",
+   "pages": "57–62",
+   "url": "https://doi.org/10.1016/j.jsat.2015.04.010",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2117016228",
+   "title": "Changes in Quality of Life following Buprenorphine Treatment: Relationship with Treatment Retention and Illicit Opioid Use",
+   "authors": [
+    {
+     "name": "Shannon Gwin Mitchell",
+     "ibr": false
+    },
+    {
+     "name": "Jan Gryczynski",
+     "ibr": false
+    },
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    },
+    {
+     "name": "C. Patrick Myers",
+     "ibr": false
+    },
+    {
+     "name": "Kevin E. O’Grady",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild K. Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Psychoactive Drugs",
+   "year": 2015,
+   "volume": "47",
+   "issue": "2",
+   "pages": "149–157",
+   "url": "https://doi.org/10.1080/02791072.2015.1014948",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2092803770",
+   "title": "Corn oil, but not cocaine, is a more effective reinforcer in obese than in lean Zucker rats",
+   "authors": [
+    {
+     "name": "Edward A. Townsend",
+     "ibr": false
+    },
+    {
+     "name": "Lauren N. Beloate",
+     "ibr": false
+    },
+    {
+     "name": "Sally L. Huskinson",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Kevin B. Freeman",
+     "ibr": false
+    }
+   ],
+   "venue": "Physiology & Behavior",
+   "year": 2015,
+   "volume": "143",
+   "issue": "",
+   "pages": "136–141",
+   "url": "https://doi.org/10.1016/j.physbeh.2015.03.002",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W1988620942",
+   "title": "Effects of X-Ray Radiation on Complex Visual Discrimination Learning and Social Recognition Memory in Rats",
+   "authors": [
+    {
+     "name": "Catherine M. Davis",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Elwood Armour",
+     "ibr": false
+    },
+    {
+     "name": "Virginia L. Gooden",
+     "ibr": false
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": true
+    },
+    {
+     "name": "Michael R. Weed",
+     "ibr": false
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": true
+    }
+   ],
+   "venue": "PLoS ONE",
+   "year": 2014,
+   "volume": "9",
+   "issue": "8",
+   "pages": "e104393",
+   "url": "https://doi.org/10.1371/journal.pone.0104393",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2055158083",
+   "title": "Inter-Method Reliability of Progression Sizes in a Hypothetical Purchase Task: Implications for Empirical Public Policy",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "The Psychological Record",
+   "year": 2014,
+   "volume": "64",
+   "issue": "4",
+   "pages": "671–679",
+   "url": "https://doi.org/10.1007/s40732-014-0076-1",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2083891971",
+   "title": "Chronic Pain, Addiction, and Zohydro",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": true
+    }
+   ],
+   "venue": "New England Journal of Medicine",
+   "year": 2014,
+   "volume": "370",
+   "issue": "22",
+   "pages": "2061–2063",
+   "url": "https://doi.org/10.1056/nejmp1404181",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2117338753",
+   "title": "Individual Differences in Attentional Deficits and Dopaminergic Protein Levels following Exposure to Proton Radiation",
+   "authors": [
+    {
+     "name": "Catherine M. Davis",
+     "ibr": false
+    },
+    {
+     "name": "Kathleen L. DeCicco-Skinner",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": false
+    }
+   ],
+   "venue": "Radiation Research",
+   "year": 2014,
+   "volume": "181",
+   "issue": "3",
+   "pages": "258–271",
+   "url": "https://doi.org/10.1667/rr13359.1",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2079206634",
+   "title": "Confronting the Stigma of Opioid Use Disorder—and Its Treatment",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "JAMA",
+   "year": 2014,
+   "volume": "311",
+   "issue": "14",
+   "pages": "1393",
+   "url": "https://doi.org/10.1001/jama.2014.2147",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2035923369",
+   "title": "Assessment of the effects of contingent histamine injections on the reinforcing effectiveness of cocaine using behavioral economic and progressive-ratio designs",
+   "authors": [
+    {
+     "name": "Kevin B. Freeman",
+     "ibr": false
+    },
+    {
+     "name": "Brian C. McMaster",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "William L. Woolverton",
+     "ibr": false
+    }
+   ],
+   "venue": "Psychopharmacology",
+   "year": 2014,
+   "volume": "231",
+   "issue": "12",
+   "pages": "2395–2403",
+   "url": "https://doi.org/10.1007/s00213-013-3396-y",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2074404933",
+   "title": "Treatment Outcomes of African American Buprenorphine Patients by Parole and Probation Status",
+   "authors": [
+    {
+     "name": "Shannon Gwin Mitchell",
+     "ibr": false
+    },
+    {
+     "name": "Jan Gryczynski",
+     "ibr": false
+    },
+    {
+     "name": "Sharon M. Kelly",
+     "ibr": false
+    },
+    {
+     "name": "Kevin E. O’Grady",
+     "ibr": false
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild K. Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Drug Issues",
+   "year": 2014,
+   "volume": "44",
+   "issue": "1",
+   "pages": "69–82",
+   "url": "https://doi.org/10.1177/0022042613491106",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W1970939183",
+   "title": "Leaving buprenorphine treatment: Patients' reasons for cessation of care",
+   "authors": [
+    {
+     "name": "Jan Gryczynski",
+     "ibr": false
+    },
+    {
+     "name": "Shannon Gwin Mitchell",
+     "ibr": false
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": false
+    },
+    {
+     "name": "Kevin E. O’Grady",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild K. Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Substance Abuse Treatment",
+   "year": 2013,
+   "volume": "46",
+   "issue": "3",
+   "pages": "356–361",
+   "url": "https://doi.org/10.1016/j.jsat.2013.10.004",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W1608624566",
+   "title": "Behavioral economic analysis of demand for fuel in North America",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": false
+    },
+    {
+     "name": "Scott W. Partington",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of Applied Behavior Analysis",
+   "year": 2013,
+   "volume": "46",
+   "issue": "3",
+   "pages": "651–655",
+   "url": "https://doi.org/10.1002/jaba.64",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2082232890",
+   "title": "EMS Runs for Suspected Opioid Overdose: Implications for Surveillance and Prevention",
+   "authors": [
+    {
+     "name": "Amy Knowlton",
+     "ibr": false
+    },
+    {
+     "name": "Brian W. Weir",
+     "ibr": false
+    },
+    {
+     "name": "Frank Hazzard",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Junette McWilliams",
+     "ibr": false
+    },
+    {
+     "name": "Julie Fields",
+     "ibr": true
+    },
+    {
+     "name": "Wade Gaasch",
+     "ibr": false
+    }
+   ],
+   "venue": "Prehospital Emergency Care",
+   "year": 2013,
+   "volume": "17",
+   "issue": "3",
+   "pages": "317–329",
+   "url": "https://doi.org/10.3109/10903127.2013.792888",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2003884991",
+   "title": "Retention in methadone and buprenorphine treatment among African Americans",
+   "authors": [
+    {
+     "name": "Jan Gryczynski",
+     "ibr": false
+    },
+    {
+     "name": "Shannon Gwin Mitchell",
+     "ibr": false
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": false
+    },
+    {
+     "name": "Sharon M. Kelly",
+     "ibr": false
+    },
+    {
+     "name": "C. Patrick Myers",
+     "ibr": false
+    },
+    {
+     "name": "Kevin E. O'Grady",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild K. Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Substance Abuse Treatment",
+   "year": 2013,
+   "volume": "45",
+   "issue": "3",
+   "pages": "287–292",
+   "url": "https://doi.org/10.1016/j.jsat.2013.02.008",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2076494521",
+   "title": "The medial preoptic area modulates cocaine-induced activity in female rats",
+   "authors": [
+    {
+     "name": "Daniel J. Tobiansky",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Tomoko Hattori",
+     "ibr": false
+    },
+    {
+     "name": "Ryan G. Will",
+     "ibr": false
+    },
+    {
+     "name": "Victoria L. Nutsch",
+     "ibr": false
+    },
+    {
+     "name": "Juan M. Dominguez",
+     "ibr": false
+    }
+   ],
+   "venue": "Behavioral Neuroscience",
+   "year": 2013,
+   "volume": "127",
+   "issue": "2",
+   "pages": "293–302",
+   "url": "https://doi.org/10.1037/a0031949",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2155146294",
+   "title": "Patient Perspectives on Choosing Buprenorphine Over Methadone in an Urban, Equal-Access System",
+   "authors": [
+    {
+     "name": "Jan Gryczynski",
+     "ibr": false
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": false
+    },
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    },
+    {
+     "name": "Kristi A. Dušek",
+     "ibr": false
+    },
+    {
+     "name": "Nishan Gugsa",
+     "ibr": false
+    },
+    {
+     "name": "Cristin L. Monroe",
+     "ibr": false
+    },
+    {
+     "name": "Kevin E. O'Grady",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild K. Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Shannon Gwin Mitchell",
+     "ibr": false
+    }
+   ],
+   "venue": "The American Journal on Addictions",
+   "year": 2013,
+   "volume": "22",
+   "issue": "3",
+   "pages": "285–291",
+   "url": "https://doi.org/10.1111/j.1521-0391.2012.12004.x",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W1549471251",
+   "title": "BEHAVIORAL ECONOMICS AND EMPIRICAL PUBLIC POLICY",
+   "authors": [
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2013,
+   "volume": "99",
+   "issue": "1",
+   "pages": "98–124",
+   "url": "https://doi.org/10.1002/jeab.7",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2010869255",
+   "title": "Carol Nagy (Jacklin) (1939–2011)",
+   "authors": [
+    {
+     "name": "Jeanne Marecek",
+     "ibr": false
+    },
+    {
+     "name": "Barrie Thorne",
+     "ibr": true
+    }
+   ],
+   "venue": "American Psychologist",
+   "year": 2012,
+   "volume": "67",
+   "issue": "9",
+   "pages": "802",
+   "url": "https://doi.org/10.1037/a0030381",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2237673346",
+   "title": "Effects of Autonomous Mission Management on Crew Performance, Behavior, and Physiology: Insights from Ground-Based Experiments",
+   "authors": [
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": true
+    },
+    {
+     "name": "Zabecca S. Brinson",
+     "ibr": true
+    },
+    {
+     "name": "Eric D. Gasior",
+     "ibr": true
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": true
+    }
+   ],
+   "venue": "On Orbit and Beyond",
+   "year": 2012,
+   "volume": "",
+   "issue": "",
+   "pages": "245–266",
+   "url": "https://doi.org/10.1007/978-3-642-30583-2_13",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W2153089350",
+   "title": "Maximizing information from space data resources: a case for expanding integration across research disciplines",
+   "authors": [
+    {
+     "name": "Nandu Goswami",
+     "ibr": false
+    },
+    {
+     "name": "Jerry J. Batzel",
+     "ibr": false
+    },
+    {
+     "name": "Gilles Clément",
+     "ibr": false
+    },
+    {
+     "name": "T. Peter Stein",
+     "ibr": false
+    },
+    {
+     "name": "Alan R. Hargens",
+     "ibr": false
+    },
+    {
+     "name": "M. Keith Sharp",
+     "ibr": false
+    },
+    {
+     "name": "Andrew P. Blaber",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Helmut G. Hinghofer-Szalkay",
+     "ibr": false
+    }
+   ],
+   "venue": "European Journal of Applied Physiology",
+   "year": 2012,
+   "volume": "113",
+   "issue": "7",
+   "pages": "1645–1654",
+   "url": "https://doi.org/10.1007/s00421-012-2507-5",
+   "type": "review",
+   "tags": []
+  },
+  {
+   "id": "W2005728294",
+   "title": "A randomized trial of intensive outpatient (IOP) vs. standard outpatient (OP) buprenorphine treatment for African Americans",
+   "authors": [
+    {
+     "name": "Shannon Gwin Mitchell",
+     "ibr": false
+    },
+    {
+     "name": "Jan Gryczynski",
+     "ibr": false
+    },
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    },
+    {
+     "name": "Kevin E. O’Grady",
+     "ibr": false
+    },
+    {
+     "name": "Yngvild K. Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": false
+    }
+   ],
+   "venue": "Drug and Alcohol Dependence",
+   "year": 2012,
+   "volume": "128",
+   "issue": "3",
+   "pages": "222–229",
+   "url": "https://doi.org/10.1016/j.drugalcdep.2012.08.027",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2025291736",
+   "title": "Using the Moon as a high-fidelity analogue environment to study biological and behavioral effects of long-duration space exploration",
+   "authors": [
+    {
+     "name": "Nandu Goswami",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Patrick De Boever",
+     "ibr": false
+    },
+    {
+     "name": "Gilles Clément",
+     "ibr": false
+    },
+    {
+     "name": "Alan R. Hargens",
+     "ibr": false
+    },
+    {
+     "name": "Jack A. Loeppky",
+     "ibr": false
+    },
+    {
+     "name": "Joyce M. Evans",
+     "ibr": false
+    },
+    {
+     "name": "T. Peter Stein",
+     "ibr": false
+    },
+    {
+     "name": "Andrew P. Blaber",
+     "ibr": false
+    },
+    {
+     "name": "Jack J.W.A. Van Loon",
+     "ibr": false
+    },
+    {
+     "name": "Tadaaki Mano",
+     "ibr": false
+    },
+    {
+     "name": "Satoshi Iwase",
+     "ibr": false
+    },
+    {
+     "name": "Guenther Reitz",
+     "ibr": false
+    },
+    {
+     "name": "Helmut G. Hinghofer-Szalkay",
+     "ibr": false
+    }
+   ],
+   "venue": "Planetary and Space Science",
+   "year": 2012,
+   "volume": "74",
+   "issue": "1",
+   "pages": "111–120",
+   "url": "https://doi.org/10.1016/j.pss.2012.07.030",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W1967664675",
+   "title": "Work Schedules and Fatigue Management Strategies in Air Traffic Control (ATC)",
+   "authors": [
+    {
+     "name": "Judith Orasanu",
+     "ibr": false
+    },
+    {
+     "name": "Thomas E. Nesthus",
+     "ibr": false
+    },
+    {
+     "name": "Bonny Parke",
+     "ibr": false
+    },
+    {
+     "name": "Alan Hobbs",
+     "ibr": false
+    },
+    {
+     "name": "Vicki Dulchinos",
+     "ibr": false
+    },
+    {
+     "name": "Norbert O. Kraft",
+     "ibr": false
+    },
+    {
+     "name": "Lori McDonnell",
+     "ibr": false
+    },
+    {
+     "name": "Barrett Anderson",
+     "ibr": false
+    },
+    {
+     "name": "Yuri Tada",
+     "ibr": false
+    },
+    {
+     "name": "Melissa Mallis",
+     "ibr": true
+    }
+   ],
+   "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+   "year": 2011,
+   "volume": "55",
+   "issue": "1",
+   "pages": "1–5",
+   "url": "https://doi.org/10.1177/1071181311551001",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2479099233",
+   "title": "A Multiplayer Team Performance Task: Design and Evaluation",
+   "authors": [
+    {
+     "name": "Henry H. Emurian",
+     "ibr": false
+    },
+    {
+     "name": "Gerald C. Canfield",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Zabecca S. Brinson",
+     "ibr": true
+    },
+    {
+     "name": "Eric D. Gasior",
+     "ibr": true
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": false
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": false
+    }
+   ],
+   "venue": "Business, Technological, and Social Dimensions of Computer Games",
+   "year": 2011,
+   "volume": "",
+   "issue": "",
+   "pages": "201–219",
+   "url": "https://doi.org/10.4018/978-1-60960-567-4.ch013",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W2142546132",
+   "title": "Effects of the delta-opioid agonist SNC80 on the abuse liability of methadone in rhesus monkeys: a behavioral economic analysis",
+   "authors": [
+    {
+     "name": "Matthew L. Banks",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "John E. Folk",
+     "ibr": false
+    },
+    {
+     "name": "Kenner C. Rice",
+     "ibr": false
+    },
+    {
+     "name": "S. Stevens Negus",
+     "ibr": false
+    }
+   ],
+   "venue": "Psychopharmacology",
+   "year": 2011,
+   "volume": "216",
+   "issue": "3",
+   "pages": "431–439",
+   "url": "https://doi.org/10.1007/s00213-011-2235-2",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W1592477758",
+   "title": "Predicting cognitive impairment and accident risk",
+   "authors": [
+    {
+     "name": "Thomas G. Raslear",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Hans P.A. Van Dongen",
+     "ibr": false
+    }
+   ],
+   "venue": "Progress in Brain Research",
+   "year": 2011,
+   "volume": "190",
+   "issue": "",
+   "pages": "155–167",
+   "url": "https://doi.org/10.1016/b978-0-444-53817-8.00010-4",
+   "type": "book-chapter",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2074080319",
+   "title": "Impulsivity and risk-taking in co-occurring psychotic disorders and substance abuse",
+   "authors": [
+    {
+     "name": "Stephanie Marcello Duva",
+     "ibr": false
+    },
+    {
+     "name": "Steven Michael Silverstein",
+     "ibr": false
+    },
+    {
+     "name": "Ralph Spiga",
+     "ibr": true
+    }
+   ],
+   "venue": "Psychiatry Research",
+   "year": 2010,
+   "volume": "186",
+   "issue": "2-3",
+   "pages": "351–355",
+   "url": "https://doi.org/10.1016/j.psychres.2010.08.014",
+   "type": "article",
+   "tags": [
+    "Discounting"
+   ]
+  },
+  {
+   "id": "W2092185096",
+   "title": "Assessing the role of the medial preoptic area in ethanol-induced hypothermia",
+   "authors": [
+    {
+     "name": "Ashley T. Westerman",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Rebecca C. Price",
+     "ibr": false
+    },
+    {
+     "name": "Juan M. Dominguez",
+     "ibr": false
+    }
+   ],
+   "venue": "Neuroscience Letters",
+   "year": 2010,
+   "volume": "475",
+   "issue": "1",
+   "pages": "25–28",
+   "url": "https://doi.org/10.1016/j.neulet.2010.03.034",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2199825070",
+   "title": "Aircrew Fatigue, Sleep Need and Circadian Rhythmicity",
+   "authors": [
+    {
+     "name": "Melissa M. Mallis",
+     "ibr": true
+    },
+    {
+     "name": "Siobhan Banks",
+     "ibr": false
+    },
+    {
+     "name": "David F. Dinges",
+     "ibr": false
+    }
+   ],
+   "venue": "Human Factors in Aviation",
+   "year": 2010,
+   "volume": "",
+   "issue": "",
+   "pages": "401–436",
+   "url": "https://doi.org/10.1016/b978-0-12-374518-7.00013-4",
+   "type": "book-chapter",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2022947365",
+   "title": "The Cost of Poor Sleep: Workplace Productivity Loss and Associated Costs",
+   "authors": [
+    {
+     "name": "Mark R. Rosekind",
+     "ibr": false
+    },
+    {
+     "name": "Kevin B. Gregory",
+     "ibr": true
+    },
+    {
+     "name": "Melissa M. Mallis",
+     "ibr": true
+    },
+    {
+     "name": "Summer L. Brandt",
+     "ibr": true
+    },
+    {
+     "name": "Brian Seal",
+     "ibr": true
+    },
+    {
+     "name": "Debra Lerner",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of Occupational & Environmental Medicine",
+   "year": 2010,
+   "volume": "52",
+   "issue": "1",
+   "pages": "91–98",
+   "url": "https://doi.org/10.1097/jom.0b013e3181c78c30",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2021611912",
+   "title": "Behavioral and biological effects of autonomous versus scheduled mission management in simulated space-dwelling groups",
+   "authors": [
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": true
+    },
+    {
+     "name": "Henry H. Emurian",
+     "ibr": false
+    },
+    {
+     "name": "Eric D. Gasior",
+     "ibr": true
+    },
+    {
+     "name": "Zabecca S. Brinson",
+     "ibr": true
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": true
+    }
+   ],
+   "venue": "Acta Astronautica",
+   "year": 2009,
+   "volume": "68",
+   "issue": "9-10",
+   "pages": "1581–1588",
+   "url": "https://doi.org/10.1016/j.actaastro.2009.09.034",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2015842437",
+   "title": "The antiepileptic primidone impairs male rat sexual behavior",
+   "authors": [
+    {
+     "name": "Ashley T. Westerman",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Evan T. Creed",
+     "ibr": false
+    },
+    {
+     "name": "Zachary E. Hurwitz",
+     "ibr": false
+    },
+    {
+     "name": "Juan M. Dominguez",
+     "ibr": false
+    }
+   ],
+   "venue": "Pharmacology Biochemistry and Behavior",
+   "year": 2009,
+   "volume": "93",
+   "issue": "2",
+   "pages": "160–164",
+   "url": "https://doi.org/10.1016/j.pbb.2009.05.006",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2619848923",
+   "title": "Evaluation of 12 hr shift schedule rotations refinery operations",
+   "authors": [
+    {
+     "name": "Steven R. Hursh",
+     "ibr": false
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    }
+   ],
+   "venue": "",
+   "year": 2009,
+   "volume": "",
+   "issue": "",
+   "pages": "284–329",
+   "url": "https://jhu.pure.elsevier.com/en/publications/evaluation-of-12-hr-shift-schedule-rotations-refinery-operations-4",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2064607749",
+   "title": "Assessing the effectiveness of an Internet-based videoconferencing platform for delivering intensified substance abuse counseling",
+   "authors": [
+    {
+     "name": "Van L. King",
+     "ibr": false
+    },
+    {
+     "name": "Kenneth B. Stoller",
+     "ibr": false
+    },
+    {
+     "name": "Michael Kidorf",
+     "ibr": false
+    },
+    {
+     "name": "Kori Kindbom",
+     "ibr": false
+    },
+    {
+     "name": "Steven Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Thomas Brady",
+     "ibr": false
+    },
+    {
+     "name": "Robert K. Brooner",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Substance Abuse Treatment",
+   "year": 2008,
+   "volume": "36",
+   "issue": "3",
+   "pages": "331–338",
+   "url": "https://doi.org/10.1016/j.jsat.2008.06.011",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2031754396",
+   "title": "Neurobehavioral Effects of Head-only Gamma-Radiation Exposure in Rats",
+   "authors": [
+    {
+     "name": "Robert D. Hienz",
+     "ibr": false
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": true
+    },
+    {
+     "name": "Virginia L. Gooden",
+     "ibr": false
+    },
+    {
+     "name": "Marcelo E. Vazquez",
+     "ibr": false
+    },
+    {
+     "name": "Michael R. Weed",
+     "ibr": false
+    }
+   ],
+   "venue": "Radiation Research",
+   "year": 2008,
+   "volume": "170",
+   "issue": "3",
+   "pages": "292–298",
+   "url": "https://doi.org/10.1667/rr1222.1",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2011976865",
+   "title": "Demand for cocaine and food over time",
+   "authors": [
+    {
+     "name": "Chesley J. Christensen",
+     "ibr": false
+    },
+    {
+     "name": "Alan Silberberg",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Peter G. Roma",
+     "ibr": true
+    },
+    {
+     "name": "Anthony L. Riley",
+     "ibr": false
+    }
+   ],
+   "venue": "Pharmacology Biochemistry and Behavior",
+   "year": 2008,
+   "volume": "91",
+   "issue": "2",
+   "pages": "209–216",
+   "url": "https://doi.org/10.1016/j.pbb.2008.07.009",
+   "type": "article",
+   "tags": [
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2009254701",
+   "title": "Effects of incentives on psychosocial performances in simulated space-dwelling groups",
+   "authors": [
+    {
+     "name": "Robert D. Hienz",
+     "ibr": false
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": false
+    },
+    {
+     "name": "Eric D. Gasior",
+     "ibr": true
+    },
+    {
+     "name": "Kevin R. Spence",
+     "ibr": true
+    },
+    {
+     "name": "Henry H. Emurian",
+     "ibr": false
+    }
+   ],
+   "venue": "Acta Astronautica",
+   "year": 2008,
+   "volume": "63",
+   "issue": "7-10",
+   "pages": "800–810",
+   "url": "https://doi.org/10.1016/j.actaastro.2008.03.003",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2084029417",
+   "title": "Essential value of cocaine and food in rats: tests of the exponential model of demand",
+   "authors": [
+    {
+     "name": "Chesley J. Christensen",
+     "ibr": false
+    },
+    {
+     "name": "Alan Silberberg",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Mary E. Huntsberry",
+     "ibr": false
+    },
+    {
+     "name": "Anthony L. Riley",
+     "ibr": false
+    }
+   ],
+   "venue": "Psychopharmacology",
+   "year": 2008,
+   "volume": "198",
+   "issue": "2",
+   "pages": "221–229",
+   "url": "https://doi.org/10.1007/s00213-008-1120-0",
+   "type": "article",
+   "tags": [
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2013255161",
+   "title": "The Mobile Health Experience—A Blueprint for Expanding Access to Substance Abuse Treatment",
+   "authors": [
+    {
+     "name": "Carol B. Butler",
+     "ibr": true
+    },
+    {
+     "name": "Suzan Swanton",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of Maintenance in the Addictions",
+   "year": 2008,
+   "volume": "3",
+   "issue": "2-4",
+   "pages": "17–36",
+   "url": "https://doi.org/10.1300/j126v03n02_05",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2054934812",
+   "title": "Economic demand and essential value",
+   "authors": [
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Alan Silberberg",
+     "ibr": false
+    }
+   ],
+   "venue": "Psychological Review",
+   "year": 2008,
+   "volume": "115",
+   "issue": "1",
+   "pages": "186–198",
+   "url": "https://doi.org/10.1037/0033-295x.115.1.186",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2067157541",
+   "title": "TESTS OF BEHAVIORAL‐ECONOMIC ASSESSMENTS OF RELATIVE REINFORCER EFFICACY II: ECONOMIC COMPLEMENTS",
+   "authors": [
+    {
+     "name": "Gregory J. Madden",
+     "ibr": false
+    },
+    {
+     "name": "John R. Smethells",
+     "ibr": false
+    },
+    {
+     "name": "Eric E. Ewan",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2007,
+   "volume": "88",
+   "issue": "3",
+   "pages": "355–367",
+   "url": "https://doi.org/10.1901/jeab.2007.88-355",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W2041198672",
+   "title": "Developing Mathematical Models of Neurobehavioral Performance for the “Real World”",
+   "authors": [
+    {
+     "name": "Dennis A. Dean",
+     "ibr": false
+    },
+    {
+     "name": "Adam Fletcher",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Elizabeth B. Klerman",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Biological Rhythms",
+   "year": 2007,
+   "volume": "22",
+   "issue": "3",
+   "pages": "246–258",
+   "url": "https://doi.org/10.1177/0748730407301376",
+   "type": "review",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W2130510398",
+   "title": "TESTS OF BEHAVIORAL‐ECONOMIC ASSESSMENTS OF RELATIVE REINFORCER EFFICACY: ECONOMIC SUBSTITUTES",
+   "authors": [
+    {
+     "name": "Gregory J. Madden",
+     "ibr": false
+    },
+    {
+     "name": "John R. Smethells",
+     "ibr": false
+    },
+    {
+     "name": "Eric E. Ewan",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 2007,
+   "volume": "87",
+   "issue": "2",
+   "pages": "219–240",
+   "url": "https://doi.org/10.1901/jeab.2007.80-06",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
+   ]
+  },
+  {
+   "id": "W1972833664",
+   "title": "Communication constraints, indexical countermeasures, and crew configuration effects in simulated space-dwelling groups",
+   "authors": [
+    {
+     "name": "Robert D. Hienz",
+     "ibr": false
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Michele J. Banner",
+     "ibr": false
+    },
+    {
+     "name": "Eric D. Gasior",
+     "ibr": true
+    },
+    {
+     "name": "Kevin R. Spence",
+     "ibr": true
+    }
+   ],
+   "venue": "Acta Astronautica",
+   "year": 2006,
+   "volume": "60",
+   "issue": "4-7",
+   "pages": "362–378",
+   "url": "https://doi.org/10.1016/j.actaastro.2006.09.005",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2104227526",
+   "title": "A Randomized Controlled Trial of Interim Methadone Maintenance",
+   "authors": [
+    {
+     "name": "Robert P. Schwartz",
+     "ibr": false
+    },
+    {
+     "name": "David A. Highfield",
+     "ibr": true
+    },
+    {
+     "name": "Jerome H. Jaffe",
+     "ibr": true
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": true
+    },
+    {
+     "name": "Carol B. Butler",
+     "ibr": true
+    },
+    {
+     "name": "Charles O. Rouse",
+     "ibr": true
+    },
+    {
+     "name": "Jason M. Callaman",
+     "ibr": true
+    },
+    {
+     "name": "Kevin E. O’Grady",
+     "ibr": true
+    },
+    {
+     "name": "Robert J. Battjes",
+     "ibr": true
+    }
+   ],
+   "venue": "Archives of General Psychiatry",
+   "year": 2006,
+   "volume": "63",
+   "issue": "1",
+   "pages": "102",
+   "url": "https://doi.org/10.1001/archpsyc.63.1.102",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W1995166638",
+   "title": "Distributed communication and psychosocial performance in simulated space dwelling groups",
+   "authors": [
+    {
+     "name": "R.D. Hienz",
+     "ibr": false
+    },
+    {
+     "name": "J.V. Brady",
+     "ibr": false
+    },
+    {
+     "name": "S.R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "L.C. Ragusa",
+     "ibr": true
+    },
+    {
+     "name": "C.O. Rouse",
+     "ibr": false
+    },
+    {
+     "name": "E.D. Gasior",
+     "ibr": false
+    }
+   ],
+   "venue": "Acta Astronautica",
+   "year": 2005,
+   "volume": "56",
+   "issue": "9-12",
+   "pages": "937–948",
+   "url": "https://doi.org/10.1016/j.actaastro.2005.01.021",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2063861029",
+   "title": "Distributed interactive communication in simulated space-dwelling groups",
+   "authors": [
+    {
+     "name": "Joseph V. Brady",
+     "ibr": false
+    },
+    {
+     "name": "Robert D. Hienz",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Leonard C. Ragusa",
+     "ibr": false
+    },
+    {
+     "name": "Charles O. Rouse",
+     "ibr": true
+    },
+    {
+     "name": "Eric D. Gasior",
+     "ibr": true
+    }
+   ],
+   "venue": "Computers in Human Behavior",
+   "year": 2003,
+   "volume": "20",
+   "issue": "2",
+   "pages": "311–340",
+   "url": "https://doi.org/10.1016/j.chb.2003.10.022",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2014317702",
+   "title": "Feasibility of referring drug users from a needle exchange program into an addiction treatment program: Experience with a mobile treatment van and LAAM maintenance",
+   "authors": [
+    {
+     "name": "Irene Kuo",
+     "ibr": false
+    },
+    {
+     "name": "Joseph Brady",
+     "ibr": true
+    },
+    {
+     "name": "Carol Butler",
+     "ibr": true
+    },
+    {
+     "name": "Robert Schwartz",
+     "ibr": false
+    },
+    {
+     "name": "Robert Brooner",
+     "ibr": false
+    },
+    {
+     "name": "David Vlahov",
+     "ibr": false
+    },
+    {
+     "name": "Steffanie A Strathdee",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Substance Abuse Treatment",
+   "year": 2003,
+   "volume": "24",
+   "issue": "1",
+   "pages": "67–74",
+   "url": "https://doi.org/10.1016/s0740-5472(02)00343-4",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2140110035",
+   "title": "Patient retention in mobile and fixed-site methadone maintenance treatment",
+   "authors": [
+    {
+     "name": "Lawrence Greenfield",
+     "ibr": true
+    },
+    {
+     "name": "Joseph V. Brady",
+     "ibr": false
+    },
+    {
+     "name": "Karst J. Besteman",
+     "ibr": true
+    },
+    {
+     "name": "Aaron De Smet",
+     "ibr": true
+    }
+   ],
+   "venue": "Drug and Alcohol Dependence",
+   "year": 1996,
+   "volume": "42",
+   "issue": "2",
+   "pages": "125–131",
+   "url": "https://doi.org/10.1016/0376-8716(96)01273-2",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2169590078",
+   "title": "Relationship between Drug Preference and Indicators of Psychiatric Impairment",
+   "authors": [
+    {
+     "name": "Patrick M. Flynn",
+     "ibr": false
+    },
+    {
+     "name": "James W. Luckey",
+     "ibr": false
+    },
+    {
+     "name": "Barry S. Brown",
+     "ibr": false
+    },
+    {
+     "name": "Jeffrey A. Hoffman",
+     "ibr": false
+    },
+    {
+     "name": "George H. Dunteman",
+     "ibr": false
+    },
+    {
+     "name": "Anne C. Theisen",
+     "ibr": false
+    },
+    {
+     "name": "Robert L. Hubbard",
+     "ibr": false
+    },
+    {
+     "name": "Richard Needle",
+     "ibr": false
+    },
+    {
+     "name": "Sid J. Schneider",
+     "ibr": false
+    },
+    {
+     "name": "Joseph J. Koman",
+     "ibr": false
+    },
+    {
+     "name": "Mohammad Atef-Vahid",
+     "ibr": false
+    },
+    {
+     "name": "Samuel Karson",
+     "ibr": false
+    },
+    {
+     "name": "Gary L. Palsgrove",
+     "ibr": false
+    },
+    {
+     "name": "Brian T. Yates",
+     "ibr": true
+    }
+   ],
+   "venue": "The American Journal of Drug and Alcohol Abuse",
+   "year": 1995,
+   "volume": "21",
+   "issue": "2",
+   "pages": "153–166",
+   "url": "https://doi.org/10.3109/00952999509002685",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2042161487",
+   "title": "Time evolution of Caldirola-Kanai oscillators",
+   "authors": [
+    {
+     "name": "S. Baskoutas",
+     "ibr": false
+    },
+    {
+     "name": "A. Jannussis",
+     "ibr": true
+    },
+    {
+     "name": "R. Mignani",
+     "ibr": false
+    }
+   ],
+   "venue": "Il Nuovo Cimento B",
+   "year": 1993,
+   "volume": "108",
+   "issue": "9",
+   "pages": "953–966",
+   "url": "https://doi.org/10.1007/bf02822858",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W1978933920",
+   "title": "Psychological Centrality of Physical Attributes: A Reexamination of the Relationship between Subjective Importance and Self-Esteem",
+   "authors": [
+    {
+     "name": "Laura N. Boldrick",
+     "ibr": true
+    }
+   ],
+   "venue": "The Journal of Psychology",
+   "year": 1983,
+   "volume": "115",
+   "issue": "1",
+   "pages": "97–102",
+   "url": "https://doi.org/10.1080/00223980.1983.9923602",
+   "type": "article",
+   "tags": []
+  }
+ ]
 }
