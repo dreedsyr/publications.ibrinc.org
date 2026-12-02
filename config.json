@@ -41,21 +41,38 @@
       ]
     },
     {
-      "label": "Substance Use Treatment",
+      "label": "Substance Use",
       "patterns": [
+        "\\balcohol\\w*",
+        "\\bethanol\\b",
+        "\\bdrink(ing|ers?)\\b",
+        "\\bdrugs?\\b",
+        "\\bopioids?\\b",
+        "\\bopiates?\\b",
+        "\\bheroin\\b",
+        "\\bcocaine\\b",
         "\\bmethadone\\b",
         "\\bbuprenorphine\\b",
         "\\bnaloxone\\b",
         "\\bnaltrexone\\b",
-        "\\bopioid (use disorder|treatment|epidemic|crisis|overdose|addiction|settlement)",
-        "\\b(substance|drug)[- ](use|abuse) (disorder )?treatment",
-        "\\baddiction (treatment|medicine)\\b",
-        "\\btreatment (of|for) (opioid|substance|drug|addiction)",
-        "\\bmedications? for (opioid|addiction)",
+        "\\bbenzodiazepine",
+        "\\bnicotine\\b",
+        "\\bcigarettes?\\b",
+        "\\bsmok(ing|ers?)\\b",
+        "\\btobacco\\b",
+        "\\bvap(e|es|ing)\\b",
+        "\\bcannabis\\b",
+        "\\bmarijuana\\b",
+        "\\bsubstance[- ](use|abuse|misuse|free)\\b",
+        "\\baddicti(on|ons|ve)\\b",
+        "\\babuse[- ](liability|potential|deterrent)\\b",
         "\\boverdose\\b",
         "\\bneedle exchange\\b",
-        "\\bsyringe (exchange|service)",
         "\\bharm reduction\\b"
+      ],
+      "where": "title_keywords",
+      "exclude": [
+        "\\btanning\\b"
       ]
     },
     {
@@ -74,5 +91,8 @@
         "\\brodents?\\b"
       ]
     }
-  ]
+  ],
+  "tag_aliases": {
+    "Substance Use Treatment": "Substance Use"
+  }
 }

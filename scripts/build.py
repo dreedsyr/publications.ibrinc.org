@@ -232,15 +232,20 @@ def download_sheet(sheet_id: str) -> bytes:
 
 # ------------------------------------------------------------ record shaping
 
-def tag_work(text: str, tag_defs: list[dict], funders: str = "") -> list[str]:
+def tag_work(text: str, tag_defs: list[dict], funders: str = "", title: str = "",
+             keywords: str = "") -> list[str]:
     """A tag applies when one of its patterns matches the text (or one of its
     optional "funders" names matches a funder) and none of its optional
-    "exclude" patterns does."""
+    "exclude" patterns does. By default the text is title + abstract +
+    OpenAlex keywords and topics. "where": "title" narrows that to the title;
+    "where": "title_keywords" to the title and OpenAlex keywords, which skips
+    passing mentions in abstracts."""
     out = []
     for t in tag_defs:
-        hit = any(re.search(p, text, re.I) for p in t.get("patterns", []))
+        scope = {"title": title, "title_keywords": title + " \n " + keywords}.get(t.get("where"), text)
+        hit = any(re.search(p, scope, re.I) for p in t.get("patterns", []))
         hit = hit or any(f.lower() in funders.lower() for f in t.get("funders", []))
-        if hit and not any(re.search(p, text, re.I) for p in t.get("exclude", [])):
+        if hit and not any(re.search(p, text + " " + scope, re.I) for p in t.get("exclude", [])):
             out.append(t["label"])
     return out
 
@@ -297,7 +302,7 @@ def shape_work(w: dict, cfg: dict, ibr_orcids: dict, source: str) -> dict:
         "pages": pages,
         "url": w.get("doi") or loc.get("landing_page_url") or w.get("id") or "",
         "type": w.get("type") or "",
-        "tags": tag_work(haystack, cfg["tags"], funders),
+        "tags": tag_work(haystack, cfg["tags"], funders, title, keywords),
         "funders": funders,
         "source": source,
     }
@@ -314,6 +319,7 @@ def parse_authors(value: str) -> list[dict]:
 
 def canon_tags(labels: list[str], cfg: dict) -> list[str]:
     known = {t["label"].lower(): t["label"] for t in cfg["tags"]}
+    known.update({k.lower(): v for k, v in cfg.get("tag_aliases", {}).items()})  # renamed tags
     seen, out = set(), []
     for lab in labels:
         lab = known.get(lab.lower(), lab)
@@ -492,6 +498,9 @@ def main() -> int:
     empty = {t: [] for t in SHEET_TABS}
 
     sheet_id = os.environ.get("CONTROL_SHEET_ID", "").strip()
+    m = re.search(r"/d/([A-Za-z0-9_-]{20,})", sheet_id)  # a full address was pasted
+    if m:
+        sheet_id = m.group(1)
     if args.sheet:
         sheet = load_sheet(args.sheet)
     elif sheet_id:

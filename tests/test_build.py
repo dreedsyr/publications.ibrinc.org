@@ -59,6 +59,8 @@ INST = [
     work(13, "Patient retention in mobile and fixed-site methadone maintenance treatment", year=1996),
     work(14, "Distributed communication in simulated space-dwelling groups", year=2005),
     work(15, "Neurobehavioral effects of gamma-radiation exposure in rats", year=2008, abstract="relevant to astronauts on space missions"),
+    work(16, "Projected alcohol demand in college students", year=2025, abstract="amid the opioid crisis and rising overdose deaths, demand"),
+    work(17, "Benzodiazepine Tapering: A Marathon, Not a Sprint", year=2026),
 ]
 ORCID = {"0000-0001-2345-6789": [
     work(20, "Paper listing only a university", year=2026, authors=(("Staff Person", "0000-0001-2345-6789", False),)),
@@ -109,8 +111,8 @@ def main():
     assert status["W9000020"] == "shown"
 
     t1 = by_title["Cross-commodity purchase tasks and alcohol demand"]
-    assert t1["tags"] == ["Behavioral Economics", "Demand"], t1["tags"]
-    assert by_title["A review of human abuse potential testing"]["tags"] == ["Demand", "Discounting"]
+    assert t1["tags"] == ["Behavioral Economics", "Demand", "Substance Use"], t1["tags"]
+    assert by_title["A review of human abuse potential testing"]["tags"] == ["Demand", "Discounting", "Substance Use"]
     assert by_title["On-demand streaming habits"]["tags"] == [], "on-demand and plural demands don't match"
     ch = by_title["Sleepiness and fatigue in shift workers & pilots"]
     assert ch["tags"] == ["Fatigue", "Sleep"] and ch["authors"][0] == {"name": "Steven R. Hursh", "ibr": True}
@@ -126,11 +128,16 @@ def main():
     assert B.norm_work_id("https://doi.org/10.3386/w12345") == "doi:10.3386/w12345"
     caps = by_title["Tests of behavioral\u2010economic assessments of relative reinforcer efficacy II: Economic complements"]
     assert [a["name"] for a in caps["authors"]] == ["Steven R. Hursh", "Jaime K. Devine", "K.E. O\u2019Grady"], caps["authors"]
-    assert by_title["Patient retention in mobile and fixed-site methadone maintenance treatment"]["tags"] == ["Substance Use Treatment"]
+    assert by_title["Patient retention in mobile and fixed-site methadone maintenance treatment"]["tags"] == ["Substance Use"]
     assert by_title["Distributed communication in simulated space-dwelling groups"]["tags"] == ["Space-Crew"]
     assert by_title["Neurobehavioral effects of gamma-radiation exposure in rats"]["tags"] == [], "animal studies are not Space-Crew"
     assert B.tag_work("x", [{"label": "N", "funders": ["Aeronautics"]}], "National Aeronautics and Space Administration") == ["N"]
     assert B.fix_caps("BEHAVIORAL ECONOMICS AND EMPIRICAL PUBLIC POLICY") == "Behavioral economics and empirical public policy"
+    assert by_title["Projected alcohol demand in college students"]["tags"] == ["Demand", "Substance Use"]
+    assert "Substance Use" not in by_title["Sleepiness and fatigue in shift workers & pilots"]["tags"]
+    assert B.canon_tags(["substance use treatment", "Sleep"], cfg) == ["Sleep", "Substance Use"], "old tag name maps to the new one"
+    assert B.tag_work("", [t for t in cfg["tags"] if t["label"] == "Substance Use"], "", "Fatigue study", "alcohol demand ; hazardous drinking") == ["Substance Use"]
+    assert by_title["Benzodiazepine Tapering: A Marathon, Not a Sprint"]["tags"] == ["Substance Use"]
     assert B.fix_caps("SLEEP") == "SLEEP" and B.fix_caps("Mixed Case TITLE") == "Mixed Case TITLE"
     print(f"OK: {len(items)} shown of {len(catalog)} catalog rows")
 
