@@ -7,7 +7,7 @@
   "Behavioral Economics",
   "Demand",
   "Discounting",
-  "Substance Use Treatment",
+  "Substance Use",
   "Space-Crew"
  ],
  "items": [
@@ -71,7 +71,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -198,7 +198,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -235,7 +235,7 @@
    "type": "article",
    "tags": [
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -312,7 +312,8 @@
    "type": "review",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -395,7 +396,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -427,7 +428,7 @@
    "url": "https://doi.org/10.1097/adm.0000000000001657",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -525,7 +526,8 @@
    "url": "https://doi.org/10.1016/j.pharmr.2025.100112",
    "type": "review",
    "tags": [
-    "Behavioral Economics"
+    "Behavioral Economics",
+    "Substance Use"
    ]
   },
   {
@@ -647,7 +649,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -741,7 +744,8 @@
    "url": "https://doi.org/10.1037/pha0000787",
    "type": "article",
    "tags": [
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -896,7 +900,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -941,7 +946,7 @@
    "type": "article",
    "tags": [
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -1048,7 +1053,8 @@
    "url": "https://doi.org/10.1037/pha0000748",
    "type": "article",
    "tags": [
-    "Discounting"
+    "Discounting",
+    "Substance Use"
    ]
   },
   {
@@ -1323,7 +1329,7 @@
    "type": "article",
    "tags": [
     "Sleep",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -1424,7 +1430,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -1495,7 +1501,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -1671,7 +1678,7 @@
    "url": "https://doi.org/10.1016/j.josat.2023.209055",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -1713,7 +1720,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -1836,7 +1843,8 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Discounting"
+    "Discounting",
+    "Substance Use"
    ]
   },
   {
@@ -2067,7 +2075,8 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Discounting"
+    "Discounting",
+    "Substance Use"
    ]
   },
   {
@@ -2262,7 +2271,7 @@
    "url": "https://doi.org/10.1016/j.mcna.2021.08.001",
    "type": "review",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -2339,7 +2348,7 @@
    "url": "https://doi.org/10.1007/978-3-030-80818-1_12",
    "type": "book-chapter",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -2451,7 +2460,7 @@
    "url": "https://doi.org/10.1001/jama.2021.1741",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -2518,7 +2527,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -2548,7 +2557,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -2910,7 +2919,7 @@
    "url": "https://doi.org/10.1001/jamainternmed.2020.0117",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -2934,7 +2943,7 @@
    "url": "https://doi.org/10.1001/jama.2020.1371",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -2990,7 +2999,7 @@
    "url": "https://doi.org/10.1093/epirev/mxaa004",
    "type": "review",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3018,7 +3027,7 @@
    "url": "https://doi.org/10.1111/jgs.16281",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3055,7 +3064,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -3083,7 +3093,7 @@
    "url": "https://doi.org/10.1001/jamainternmed.2019.5731",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3155,7 +3165,7 @@
    "url": "https://doi.org/10.1001/jama.2019.9794",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3216,7 +3226,7 @@
    "url": "https://doi.org/10.1001/jama.2019.3505",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3266,7 +3276,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3322,7 +3332,7 @@
    "url": "https://doi.org/10.1016/j.jsat.2019.01.021",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3346,7 +3356,7 @@
    "url": "https://doi.org/10.1093/wentk/9780190916039.001.0001",
    "type": "book",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3485,7 +3495,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -3635,7 +3646,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3672,7 +3683,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -3704,7 +3716,8 @@
    "url": "https://doi.org/10.1007/s40614-017-0100-2",
    "type": "article",
    "tags": [
-    "Behavioral Economics"
+    "Behavioral Economics",
+    "Substance Use"
    ]
   },
   {
@@ -3822,7 +3835,7 @@
    "url": "https://doi.org/10.1111/add.13622",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -3915,7 +3928,7 @@
    "url": "https://doi.org/10.1111/ajad.12384",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4082,7 +4095,7 @@
    "url": "https://doi.org/10.1016/j.jsat.2015.04.010",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4126,7 +4139,7 @@
    "url": "https://doi.org/10.1080/02791072.2015.1014948",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4163,7 +4176,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -4262,7 +4276,7 @@
    "url": "https://doi.org/10.1056/nejmp1404181",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4316,7 +4330,7 @@
    "url": "https://doi.org/10.1001/jama.2014.2147",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4349,7 +4363,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -4393,7 +4408,7 @@
    "url": "https://doi.org/10.1177/0022042613491106",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4433,7 +4448,7 @@
    "url": "https://doi.org/10.1016/j.jsat.2013.10.004",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4470,7 +4485,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -4514,7 +4530,7 @@
    "url": "https://doi.org/10.3109/10903127.2013.792888",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4562,7 +4578,7 @@
    "url": "https://doi.org/10.1016/j.jsat.2013.02.008",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4601,7 +4617,9 @@
    "pages": "293–302",
    "url": "https://doi.org/10.1037/a0031949",
    "type": "article",
-   "tags": []
+   "tags": [
+    "Substance Use"
+   ]
   },
   {
    "id": "W2155146294",
@@ -4652,7 +4670,7 @@
    "url": "https://doi.org/10.1111/j.1521-0391.2012.12004.x",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -4677,7 +4695,8 @@
    "type": "article",
    "tags": [
     "Behavioral Economics",
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -4831,7 +4850,7 @@
    "url": "https://doi.org/10.1016/j.drugalcdep.2012.08.027",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -5044,7 +5063,7 @@
    "tags": [
     "Behavioral Economics",
     "Demand",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -5102,7 +5121,7 @@
    "type": "article",
    "tags": [
     "Discounting",
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -5133,7 +5152,9 @@
    "pages": "25–28",
    "url": "https://doi.org/10.1016/j.neulet.2010.03.034",
    "type": "article",
-   "tags": []
+   "tags": [
+    "Substance Use"
+   ]
   },
   {
    "id": "W2199825070",
@@ -5281,7 +5302,9 @@
    "pages": "160–164",
    "url": "https://doi.org/10.1016/j.pbb.2009.05.006",
    "type": "article",
-   "tags": []
+   "tags": [
+    "Substance Use"
+   ]
   },
   {
    "id": "W2619848923",
@@ -5349,7 +5372,7 @@
    "url": "https://doi.org/10.1016/j.jsat.2008.06.011",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -5419,7 +5442,8 @@
    "url": "https://doi.org/10.1016/j.pbb.2008.07.009",
    "type": "article",
    "tags": [
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -5495,7 +5519,8 @@
    "url": "https://doi.org/10.1007/s00213-008-1120-0",
    "type": "article",
    "tags": [
-    "Demand"
+    "Demand",
+    "Substance Use"
    ]
   },
   {
@@ -5519,7 +5544,7 @@
    "url": "https://doi.org/10.1300/j126v03n02_05",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -5735,7 +5760,7 @@
    "url": "https://doi.org/10.1001/archpsyc.63.1.102",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -5859,7 +5884,7 @@
    "url": "https://doi.org/10.1016/s0740-5472(02)00343-4",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -5891,7 +5916,7 @@
    "url": "https://doi.org/10.1016/0376-8716(96)01273-2",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
@@ -5963,7 +5988,7 @@
    "url": "https://doi.org/10.3109/00952999509002685",
    "type": "article",
    "tags": [
-    "Substance Use Treatment"
+    "Substance Use"
    ]
   },
   {
