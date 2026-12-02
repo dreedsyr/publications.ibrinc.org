@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-02",
- "count": 157,
+ "count": 154,
  "tags": [
   "Fatigue",
   "Sleep",
@@ -629,11 +629,11 @@
     },
     {
      "name": "Derek D. Reed",
-     "ibr": false
+     "ibr": true
     },
     {
      "name": "David H. Epstein",
-     "ibr": true
+     "ibr": false
     },
     {
      "name": "Justin C. Strickland",
@@ -4700,28 +4700,6 @@
    ]
   },
   {
-   "id": "W2010869255",
-   "title": "Carol Nagy (Jacklin) (1939–2011)",
-   "authors": [
-    {
-     "name": "Jeanne Marecek",
-     "ibr": false
-    },
-    {
-     "name": "Barrie Thorne",
-     "ibr": true
-    }
-   ],
-   "venue": "American Psychologist",
-   "year": 2012,
-   "volume": "67",
-   "issue": "9",
-   "pages": "802",
-   "url": "https://doi.org/10.1037/a0030381",
-   "type": "article",
-   "tags": []
-  },
-  {
    "id": "W2237673346",
    "title": "Effects of Autonomous Mission Management on Crew Performance, Behavior, and Physiology: Insights from Ground-Based Experiments",
    "authors": [
@@ -5990,50 +5968,6 @@
    "tags": [
     "Substance Use"
    ]
-  },
-  {
-   "id": "W2042161487",
-   "title": "Time evolution of Caldirola-Kanai oscillators",
-   "authors": [
-    {
-     "name": "S. Baskoutas",
-     "ibr": false
-    },
-    {
-     "name": "A. Jannussis",
-     "ibr": true
-    },
-    {
-     "name": "R. Mignani",
-     "ibr": false
-    }
-   ],
-   "venue": "Il Nuovo Cimento B",
-   "year": 1993,
-   "volume": "108",
-   "issue": "9",
-   "pages": "953–966",
-   "url": "https://doi.org/10.1007/bf02822858",
-   "type": "article",
-   "tags": []
-  },
-  {
-   "id": "W1978933920",
-   "title": "Psychological Centrality of Physical Attributes: A Reexamination of the Relationship between Subjective Importance and Self-Esteem",
-   "authors": [
-    {
-     "name": "Laura N. Boldrick",
-     "ibr": true
-    }
-   ],
-   "venue": "The Journal of Psychology",
-   "year": 1983,
-   "volume": "115",
-   "issue": "1",
-   "pages": "97–102",
-   "url": "https://doi.org/10.1080/00223980.1983.9923602",
-   "type": "article",
-   "tags": []
   }
  ]
 }
