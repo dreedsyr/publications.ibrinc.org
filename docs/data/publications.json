@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02",
- "count": 154,
+ "generated": "2026-12-04",
+ "count": 158,
  "tags": [
   "Fatigue",
   "Sleep",
@@ -11,6 +11,60 @@
   "Space-Crew"
  ],
  "items": [
+  {
+   "id": "W7242132703",
+   "title": "Modeling Demand and Essential Value of Drugs for Abuse Potential",
+   "authors": [
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Matthew L. Banks",
+     "ibr": false
+    },
+    {
+     "name": "S. Stevens Negus",
+     "ibr": false
+    },
+    {
+     "name": "David N. Kearns",
+     "ibr": false
+    },
+    {
+     "name": "Dominic Chiapperino",
+     "ibr": false
+    },
+    {
+     "name": "Chad J. Reissig",
+     "ibr": false
+    },
+    {
+     "name": "Neil B. Varshneya",
+     "ibr": false
+    }
+   ],
+   "venue": "Perspectives on Behavior Science",
+   "year": 2026,
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "url": "https://doi.org/10.1007/s40614-026-00520-5",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand",
+    "Substance Use"
+   ]
+  },
   {
    "id": "W7164202142",
    "title": "Using Behavioral Economics to Examine Community Shelter Use Intention in a Kansas Sample",
@@ -2205,7 +2259,7 @@
      "ibr": true
     },
     {
-     "name": "Rachel N.S. Foster",
+     "name": "Rachel N. S. Foster",
      "ibr": false
     },
     {
@@ -5968,6 +6022,66 @@
    "tags": [
     "Substance Use"
    ]
+  },
+  {
+   "id": "W2124549218",
+   "title": "Marijuana and Benzodiazepines in Patients Receiving Methadone Treatment",
+   "authors": [
+    {
+     "name": "Robert L. DuPont",
+     "ibr": true
+    },
+    {
+     "name": "K. E. Saylor",
+     "ibr": false
+    }
+   ],
+   "venue": "JAMA: The Journal of the American Medical Association",
+   "year": 1989,
+   "volume": "261",
+   "issue": "23",
+   "pages": "3409",
+   "url": "https://doi.org/10.1001/jama.1989.03420230061018",
+   "type": "article",
+   "tags": [
+    "Substance Use"
+   ]
+  },
+  {
+   "id": "W1981558043",
+   "title": "Annual Progress in Child Psychiatry and Child Development,",
+   "authors": [
+    {
+     "name": "Richard M. Sarles",
+     "ibr": true
+    }
+   ],
+   "venue": "Archives of Pediatrics & Adolescent Medicine",
+   "year": 1976,
+   "volume": "130",
+   "issue": "4",
+   "pages": "450",
+   "url": "https://doi.org/10.1001/archpedi.1976.02120050108030",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2017433089",
+   "title": "The Subsequent Child",
+   "authors": [
+    {
+     "name": "Stanford B. Friedman",
+     "ibr": true
+    }
+   ],
+   "venue": "Archives of Pediatrics & Adolescent Medicine",
+   "year": 1974,
+   "volume": "127",
+   "issue": "3",
+   "pages": "447",
+   "url": "https://doi.org/10.1001/archpedi.1974.02110220145030",
+   "type": "article",
+   "tags": []
   }
  ]
 }
