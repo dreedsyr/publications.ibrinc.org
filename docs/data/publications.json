@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04",
- "count": 158,
+ "count": 155,
  "tags": [
   "Fatigue",
   "Sleep",
@@ -2510,7 +2510,7 @@
    "year": 2021,
    "volume": "325",
    "issue": "12",
-   "pages": "1149",
+   "pages": "1149–1150",
    "url": "https://doi.org/10.1001/jama.2021.1741",
    "type": "article",
    "tags": [
@@ -2993,7 +2993,7 @@
    "year": 2020,
    "volume": "323",
    "issue": "11",
-   "pages": "1031",
+   "pages": "1031–1032",
    "url": "https://doi.org/10.1001/jama.2020.1371",
    "type": "article",
    "tags": [
@@ -3143,7 +3143,7 @@
    "year": 2019,
    "volume": "180",
    "issue": "1",
-   "pages": "7",
+   "pages": "7–8",
    "url": "https://doi.org/10.1001/jamainternmed.2019.5731",
    "type": "article",
    "tags": [
@@ -3215,7 +3215,7 @@
    "year": 2019,
    "volume": "322",
    "issue": "9",
-   "pages": "809",
+   "pages": "809–810",
    "url": "https://doi.org/10.1001/jama.2019.9794",
    "type": "article",
    "tags": [
@@ -3276,7 +3276,7 @@
    "year": 2019,
    "volume": "321",
    "issue": "15",
-   "pages": "1446",
+   "pages": "1446–1447",
    "url": "https://doi.org/10.1001/jama.2019.3505",
    "type": "article",
    "tags": [
@@ -4380,7 +4380,7 @@
    "year": 2014,
    "volume": "311",
    "issue": "14",
-   "pages": "1393",
+   "pages": "1393–1394",
    "url": "https://doi.org/10.1001/jama.2014.2147",
    "type": "article",
    "tags": [
@@ -5788,7 +5788,7 @@
    "year": 2006,
    "volume": "63",
    "issue": "1",
-   "pages": "102",
+   "pages": "102–109",
    "url": "https://doi.org/10.1001/archpsyc.63.1.102",
    "type": "article",
    "tags": [
@@ -6022,66 +6022,6 @@
    "tags": [
     "Substance Use"
    ]
-  },
-  {
-   "id": "W2124549218",
-   "title": "Marijuana and Benzodiazepines in Patients Receiving Methadone Treatment",
-   "authors": [
-    {
-     "name": "Robert L. DuPont",
-     "ibr": true
-    },
-    {
-     "name": "K. E. Saylor",
-     "ibr": false
-    }
-   ],
-   "venue": "JAMA: The Journal of the American Medical Association",
-   "year": 1989,
-   "volume": "261",
-   "issue": "23",
-   "pages": "3409",
-   "url": "https://doi.org/10.1001/jama.1989.03420230061018",
-   "type": "article",
-   "tags": [
-    "Substance Use"
-   ]
-  },
-  {
-   "id": "W1981558043",
-   "title": "Annual Progress in Child Psychiatry and Child Development,",
-   "authors": [
-    {
-     "name": "Richard M. Sarles",
-     "ibr": true
-    }
-   ],
-   "venue": "Archives of Pediatrics & Adolescent Medicine",
-   "year": 1976,
-   "volume": "130",
-   "issue": "4",
-   "pages": "450",
-   "url": "https://doi.org/10.1001/archpedi.1976.02120050108030",
-   "type": "article",
-   "tags": []
-  },
-  {
-   "id": "W2017433089",
-   "title": "The Subsequent Child",
-   "authors": [
-    {
-     "name": "Stanford B. Friedman",
-     "ibr": true
-    }
-   ],
-   "venue": "Archives of Pediatrics & Adolescent Medicine",
-   "year": 1974,
-   "volume": "127",
-   "issue": "3",
-   "pages": "447",
-   "url": "https://doi.org/10.1001/archpedi.1974.02110220145030",
-   "type": "article",
-   "tags": []
   }
  ]
 }
