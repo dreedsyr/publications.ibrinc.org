@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05",
- "count": 155,
+ "generated": "2026-12-08",
+ "count": 159,
  "tags": [
   "Fatigue",
   "Sleep",
@@ -58,6 +58,88 @@
    "issue": "",
    "pages": "",
    "url": "https://doi.org/10.1007/s40614-026-00520-5",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand",
+    "Substance Use"
+   ]
+  },
+  {
+   "id": "W7202075560",
+   "title": "The use of behavioral economic demand in human abuse potential assessment: A review and recommendations for future testing",
+   "authors": [
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Mikhail N. Koffarnus",
+     "ibr": false
+    },
+    {
+     "name": "Samuel F. Acuff",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Brent A. Kaplan",
+     "ibr": false
+    },
+    {
+     "name": "Alexandra Johansen",
+     "ibr": false
+    },
+    {
+     "name": "Zachary Pierce-Messick",
+     "ibr": false
+    },
+    {
+     "name": "Matthew L. Banks",
+     "ibr": false
+    },
+    {
+     "name": "S. Stevens Negus",
+     "ibr": false
+    },
+    {
+     "name": "David N. Kearns",
+     "ibr": false
+    },
+    {
+     "name": "Dominic Chiapperino",
+     "ibr": false
+    },
+    {
+     "name": "Chad J. Reissig",
+     "ibr": false
+    },
+    {
+     "name": "Neil B. Varshneya",
+     "ibr": false
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Experimental and Clinical Psychopharmacology",
+   "year": 2026,
+   "volume": "34",
+   "issue": "6",
+   "pages": "625–634",
+   "url": "https://doi.org/10.1037/pha0000877",
    "type": "article",
    "tags": [
     "Behavioral Economics",
@@ -171,88 +253,6 @@
    "tags": [
     "Behavioral Economics",
     "Demand"
-   ]
-  },
-  {
-   "id": "W7202075560",
-   "title": "The use of behavioral economic demand in human abuse potential assessment: A review and recommendations for future testing",
-   "authors": [
-    {
-     "name": "Justin C. Strickland",
-     "ibr": false
-    },
-    {
-     "name": "Derek D. Reed",
-     "ibr": true
-    },
-    {
-     "name": "Mikhail N. Koffarnus",
-     "ibr": false
-    },
-    {
-     "name": "Samuel F. Acuff",
-     "ibr": false
-    },
-    {
-     "name": "Brett W. Gelino",
-     "ibr": false
-    },
-    {
-     "name": "Madison E. Graham",
-     "ibr": false
-    },
-    {
-     "name": "Brent A. Kaplan",
-     "ibr": false
-    },
-    {
-     "name": "Alexandra Johansen",
-     "ibr": false
-    },
-    {
-     "name": "Zachary Pierce-Messick",
-     "ibr": false
-    },
-    {
-     "name": "Matthew L. Banks",
-     "ibr": false
-    },
-    {
-     "name": "S. Stevens Negus",
-     "ibr": false
-    },
-    {
-     "name": "David N. Kearns",
-     "ibr": false
-    },
-    {
-     "name": "Dominic Chiapperino",
-     "ibr": false
-    },
-    {
-     "name": "Chad J. Reissig",
-     "ibr": false
-    },
-    {
-     "name": "Neil B. Varshneya",
-     "ibr": false
-    },
-    {
-     "name": "Steven R. Hursh",
-     "ibr": true
-    }
-   ],
-   "venue": "Experimental and Clinical Psychopharmacology",
-   "year": 2026,
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "url": "https://doi.org/10.1037/pha0000877",
-   "type": "article",
-   "tags": [
-    "Behavioral Economics",
-    "Demand",
-    "Substance Use"
    ]
   },
   {
@@ -5952,6 +5952,40 @@
    ]
   },
   {
+   "id": "W2090904464",
+   "title": "Non-hermitian tunneling of open quantum systems",
+   "authors": [
+    {
+     "name": "P. Angelopoulou",
+     "ibr": false
+    },
+    {
+     "name": "S. Baskoutas",
+     "ibr": false
+    },
+    {
+     "name": "A. Jannussis",
+     "ibr": true
+    },
+    {
+     "name": "R. Mignani",
+     "ibr": false
+    },
+    {
+     "name": "V. Papatheou",
+     "ibr": false
+    }
+   ],
+   "venue": "International Journal of Modern Physics B",
+   "year": 1995,
+   "volume": "09",
+   "issue": "17",
+   "pages": "2083–2104",
+   "url": "https://doi.org/10.1142/s0217979295000823",
+   "type": "article",
+   "tags": []
+  },
+  {
    "id": "W2169590078",
    "title": "Relationship between Drug Preference and Indicators of Psychiatric Impairment",
    "authors": [
@@ -6018,6 +6052,90 @@
    "issue": "2",
    "pages": "153–166",
    "url": "https://doi.org/10.3109/00952999509002685",
+   "type": "article",
+   "tags": [
+    "Substance Use"
+   ]
+  },
+  {
+   "id": "W2069402189",
+   "title": "Effects of monetary rebates, feedback, and information on residential electricity conservation",
+   "authors": [
+    {
+     "name": "Richard A. Winett",
+     "ibr": true
+    },
+    {
+     "name": "John H. Kagel",
+     "ibr": false
+    },
+    {
+     "name": "Raymond C. Battalio",
+     "ibr": false
+    },
+    {
+     "name": "Robin C. Winkler",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Applied Psychology",
+   "year": 1978,
+   "volume": "63",
+   "issue": "1",
+   "pages": "73–80",
+   "url": "https://doi.org/10.1037/0021-9010.63.1.73",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2078849321",
+   "title": "Counting Behavior in Baboons: An Error-Contingency Reinforcement Schedule",
+   "authors": [
+    {
+     "name": "Peter K. Levison",
+     "ibr": true
+    },
+    {
+     "name": "Jack D. Findley",
+     "ibr": true
+    }
+   ],
+   "venue": "Psychological Reports",
+   "year": 1967,
+   "volume": "20",
+   "issue": "2",
+   "pages": "393–394",
+   "url": "https://doi.org/10.2466/pr0.1967.20.2.393",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W2064346694",
+   "title": "A method for training unrestrained primates to receive drug injections1,2",
+   "authors": [
+    {
+     "name": "P. K. Levison",
+     "ibr": true
+    },
+    {
+     "name": "C. B. Ferster",
+     "ibr": true
+    },
+    {
+     "name": "W. H. Niemann",
+     "ibr": true
+    },
+    {
+     "name": "J. D. Findley",
+     "ibr": true
+    }
+   ],
+   "venue": "Journal of the Experimental Analysis of Behavior",
+   "year": 1964,
+   "volume": "7",
+   "issue": "3",
+   "pages": "253–254",
+   "url": "https://doi.org/10.1901/jeab.1964.7-253",
    "type": "article",
    "tags": [
     "Substance Use"
