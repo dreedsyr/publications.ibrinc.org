@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08",
- "count": 159,
+ "generated": "2026-12-10",
+ "count": 160,
  "tags": [
   "Fatigue",
   "Sleep",
@@ -11,6 +11,40 @@
   "Space-Crew"
  ],
  "items": [
+  {
+   "id": "W7248782510",
+   "title": "Operant Demand Curves as Policy Instruments: Behavioral Economics in Experimental Health and Safety Policy",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    },
+    {
+     "name": "Justin C. Strickland",
+     "ibr": false
+    },
+    {
+     "name": "Jack E. Henningfield",
+     "ibr": false
+    }
+   ],
+   "venue": "Policy Insights from the Behavioral and Brain Sciences",
+   "year": 2026,
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "url": "https://doi.org/10.1177/23727322261515965",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand",
+    "Substance Use"
+   ]
+  },
   {
    "id": "W7242132703",
    "title": "Modeling Demand and Essential Value of Drugs for Abuse Potential",
