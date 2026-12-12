@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10",
- "count": 160,
+ "generated": "2026-12-12",
+ "count": 157,
  "tags": [
   "Fatigue",
   "Sleep",
@@ -5986,40 +5986,6 @@
    ]
   },
   {
-   "id": "W2090904464",
-   "title": "Non-hermitian tunneling of open quantum systems",
-   "authors": [
-    {
-     "name": "P. Angelopoulou",
-     "ibr": false
-    },
-    {
-     "name": "S. Baskoutas",
-     "ibr": false
-    },
-    {
-     "name": "A. Jannussis",
-     "ibr": true
-    },
-    {
-     "name": "R. Mignani",
-     "ibr": false
-    },
-    {
-     "name": "V. Papatheou",
-     "ibr": false
-    }
-   ],
-   "venue": "International Journal of Modern Physics B",
-   "year": 1995,
-   "volume": "09",
-   "issue": "17",
-   "pages": "2083–2104",
-   "url": "https://doi.org/10.1142/s0217979295000823",
-   "type": "article",
-   "tags": []
-  },
-  {
    "id": "W2169590078",
    "title": "Relationship between Drug Preference and Indicators of Psychiatric Impairment",
    "authors": [
@@ -6090,58 +6056,6 @@
    "tags": [
     "Substance Use"
    ]
-  },
-  {
-   "id": "W2069402189",
-   "title": "Effects of monetary rebates, feedback, and information on residential electricity conservation",
-   "authors": [
-    {
-     "name": "Richard A. Winett",
-     "ibr": true
-    },
-    {
-     "name": "John H. Kagel",
-     "ibr": false
-    },
-    {
-     "name": "Raymond C. Battalio",
-     "ibr": false
-    },
-    {
-     "name": "Robin C. Winkler",
-     "ibr": false
-    }
-   ],
-   "venue": "Journal of Applied Psychology",
-   "year": 1978,
-   "volume": "63",
-   "issue": "1",
-   "pages": "73–80",
-   "url": "https://doi.org/10.1037/0021-9010.63.1.73",
-   "type": "article",
-   "tags": []
-  },
-  {
-   "id": "W2078849321",
-   "title": "Counting Behavior in Baboons: An Error-Contingency Reinforcement Schedule",
-   "authors": [
-    {
-     "name": "Peter K. Levison",
-     "ibr": true
-    },
-    {
-     "name": "Jack D. Findley",
-     "ibr": true
-    }
-   ],
-   "venue": "Psychological Reports",
-   "year": 1967,
-   "volume": "20",
-   "issue": "2",
-   "pages": "393–394",
-   "url": "https://doi.org/10.2466/pr0.1967.20.2.393",
-   "type": "article",
-   "tags": []
   },
   {
    "id": "W2064346694",
